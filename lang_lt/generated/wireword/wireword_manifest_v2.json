@@ -2,7 +2,7 @@
   "version": 1,
   "language": "lithuanian",
   "language_code": "lt",
-  "generated_at": "2026-11-10T02:26:35Z",
+  "generated_at": "2026-11-23T18:04:43Z",
   "config": {
     "audio_prefix": "/staging",
     "available_voices": [
@@ -117,7 +117,8 @@
           "zh": "基础：食物、衣服和地点",
           "zh-tw": "基礎：食物、衣服和地點"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1314
       },
       {
         "level": 2,
@@ -139,7 +140,8 @@
           "zh": "基础：物品、动物和交通工具",
           "zh-tw": "基礎：物品、動物和交通工具"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1566
       },
       {
         "level": 3,
@@ -161,7 +163,8 @@
           "zh": "身体、颜色、情绪和基本动词",
           "zh-tw": "身體、顏色、情緒和基本動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1025
       },
       {
         "level": 4,
@@ -183,7 +186,8 @@
           "zh": "数字和形状",
           "zh-tw": "數字和形狀"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2193
       },
       {
         "level": 5,
@@ -205,7 +209,8 @@
           "zh": "人物、家庭与日常活动",
           "zh-tw": "人物、家庭與日常活動"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 673
       },
       {
         "level": 6,
@@ -227,7 +232,8 @@
           "zh": "虚词、时间和问候语",
           "zh-tw": "虛詞、時間和問候語"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 240
       },
       {
         "level": 7,
@@ -249,7 +255,8 @@
           "zh": "食物、饮料和烹饪",
           "zh-tw": "食物、飲料和烹飪"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1975
       },
       {
         "level": 8,
@@ -271,7 +278,8 @@
           "zh": "年龄、身体部位和日常动词",
           "zh-tw": "年齡、身體部位和日常動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1409
       },
       {
         "level": 9,
@@ -293,7 +301,8 @@
           "zh": "感受、职业和建筑",
           "zh-tw": "感受、職業和建築"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1028
       },
       {
         "level": 10,
@@ -315,7 +324,8 @@
           "zh": "地点、交流与方位词",
           "zh-tw": "地點、溝通與方位詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 146
       },
       {
         "level": 11,
@@ -337,7 +347,8 @@
           "zh": "描述、疑问词和连接词",
           "zh-tw": "描述、疑問詞和連接詞"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 468
       },
       {
         "level": 12,
@@ -359,7 +370,8 @@
           "zh": "序数词和形状",
           "zh-tw": "序數詞和形狀"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5707
       },
       {
         "level": 13,
@@ -381,7 +393,8 @@
           "zh": "日常情绪",
           "zh-tw": "日常情緒"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5487
       },
       {
         "level": 14,
@@ -403,7 +416,8 @@
           "zh": "日常描述",
           "zh-tw": "日常描述"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 915
       },
       {
         "level": 15,
@@ -425,7 +439,8 @@
           "zh": "国家、国籍、语言和族群",
           "zh-tw": "國家、國籍、語言和族群"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 4011
       },
       {
         "level": 16,
@@ -447,7 +462,8 @@
           "zh": "描述人的性格",
           "zh-tw": "描述人的性格"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 3940
       },
       {
         "level": 17,
@@ -469,7 +485,8 @@
           "zh": "大小、质量和状态",
           "zh-tw": "大小、品質和狀態"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 952
       },
       {
         "level": 18,
@@ -491,7 +508,8 @@
           "zh": "大家庭、代词和条件",
           "zh-tw": "大家庭、代名詞和條件"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1694
       },
       {
         "level": 19,
@@ -513,7 +531,8 @@
           "zh": "学校与学习",
           "zh-tw": "學校與學習"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 976
       },
       {
         "level": 20,
@@ -535,7 +554,8 @@
           "zh": "购物与金钱",
           "zh-tw": "購物與金錢"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2000
       },
       {
         "level": 21,
@@ -557,7 +577,8 @@
           "zh": "星期和月份",
           "zh-tw": "星期和月份"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1223
       },
       {
         "level": 22,
@@ -579,7 +600,8 @@
           "zh": "时间、季节与顺序",
           "zh-tw": "時間、季節與順序"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 788
       },
       {
         "level": 23,
@@ -602,8 +624,7 @@
           "zh-tw": "地點、頻率與程度"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 332
       },
       {
         "level": 24,
@@ -626,8 +647,7 @@
           "zh-tw": "建築、房間與維修"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2134
       },
       {
         "level": 25,
@@ -650,8 +670,7 @@
           "zh-tw": "家具、電器與家居用品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4027
       },
       {
         "level": 26,
@@ -674,8 +693,7 @@
           "zh-tw": "城鎮生活與旅行"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4386
       },
       {
         "level": 27,
@@ -698,8 +716,7 @@
           "zh-tw": "服裝與顏色"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 3808
       },
       {
         "level": 28,
@@ -722,8 +739,7 @@
           "zh-tw": "動物與植物"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2203
       },
       {
         "level": 29,
@@ -746,8 +762,7 @@
           "zh-tw": "活動與日常物品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2005
       },
       {
         "level": 30,
@@ -770,8 +785,7 @@
           "zh-tw": "職業和城市場所"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4223
       },
       {
         "level": 100,
@@ -794,8 +808,13 @@
           "zh-tw": "情感與反應"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "series": "feelings-and-reactions",
+        "volume": 1,
+        "themes": [
+          "school",
+          "daily-life"
+        ],
+        "freq_rank": 9079
       },
       {
         "level": 101,
@@ -818,8 +837,7 @@
           "zh-tw": "大小與圖案"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 12000
       },
       {
         "level": 102,
@@ -842,8 +860,19 @@
           "zh-tw": "孫輩、侄甥與配偶的父母"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "heritage",
+          "school"
+        ],
+        "freq_rank": 7720
+      },
+      {
+        "level": 103,
+        "name": {
+          "en": "Describing Appearance"
+        },
+        "cefr": "B1",
+        "freq_rank": 10866
       },
       {
         "level": 105,
@@ -866,8 +895,19 @@
           "zh-tw": "副詞"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "series": "adverbs",
+        "volume": 1,
+        "freq_rank": 3186
+      },
+      {
+        "level": 106,
+        "name": {
+          "en": "Describing and Qualifying Words"
+        },
+        "cefr": "B1",
+        "series": "describing-qualifying-words",
+        "volume": 1,
+        "freq_rank": 6339
       },
       {
         "level": 109,
@@ -890,8 +930,10 @@
           "zh-tw": "廚房與家用電器"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 8123
       },
       {
         "level": 110,
@@ -914,8 +956,7 @@
           "zh-tw": "建築與構造物"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 7012
       },
       {
         "level": 114,
@@ -938,8 +979,11 @@
           "zh-tw": "公共建築"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 14564
       },
       {
         "level": 115,
@@ -962,8 +1006,11 @@
           "zh-tw": "更多城鎮場所"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 7662
       },
       {
         "level": 119,
@@ -986,8 +1033,11 @@
           "zh-tw": "家具"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "daily-life",
+          "school"
+        ],
+        "freq_rank": 12221
       },
       {
         "level": 120,
@@ -1010,8 +1060,10 @@
           "zh-tw": "建築的組成部分"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 12264
       },
       {
         "level": 125,
@@ -1034,8 +1086,25 @@
           "zh-tw": "更多動物"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 4746
+      },
+      {
+        "level": 126,
+        "name": {
+          "en": "Wild Animals and Birds"
+        },
+        "cefr": "B1"
+      },
+      {
+        "level": 127,
+        "name": {
+          "en": "Insects, Reptiles and Sea Animals"
+        },
+        "cefr": "B1",
+        "freq_rank": 5346
       },
       {
         "level": 130,
@@ -1058,8 +1127,10 @@
           "zh-tw": "野生動物與家養動物"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 8031
       },
       {
         "level": 133,
@@ -1082,8 +1153,23 @@
           "zh-tw": "健康與身體"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "travel",
+          "daily-life",
+          "school"
+        ],
+        "freq_rank": 4828
+      },
+      {
+        "level": 134,
+        "name": {
+          "en": "Health Care and Recovery"
+        },
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 9598
       },
       {
         "level": 135,
@@ -1106,8 +1192,22 @@
           "zh-tw": "自然與景觀"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 2037
+      },
+      {
+        "level": 136,
+        "name": {
+          "en": "Reactions and Emotional Expression"
+        },
+        "themes": [
+          "daily-life",
+          "heritage"
+        ],
+        "freq_rank": 10022
       },
       {
         "level": 140,
@@ -1130,8 +1230,11 @@
           "zh-tw": "科技與電腦"
         },
         "cefr": "B1",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "themes": [
+          "work",
+          "school"
+        ],
+        "freq_rank": 7157
       },
       {
         "level": 145,
@@ -1154,8 +1257,7 @@
           "zh-tw": "移動與傳送"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 3178
       },
       {
         "level": 150,
@@ -1178,8 +1280,28 @@
           "zh-tw": "思考、決定與判斷"
         },
         "cefr": "B2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4866
+      },
+      {
+        "level": 151,
+        "name": {
+          "en": "Opinions, Intentions and Communication"
+        },
+        "freq_rank": 7366
+      },
+      {
+        "level": 152,
+        "name": {
+          "en": "Thinking and Relating Verbs"
+        },
+        "cefr": "B1"
+      },
+      {
+        "level": 153,
+        "name": {
+          "en": "Getting, Changing and Doing Verbs"
+        },
+        "cefr": "B1"
       },
       {
         "level": 160,
@@ -1201,7 +1323,8 @@
           "zh": "更多身体部位",
           "zh-tw": "更多身體部位"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 6629
       },
       {
         "level": 162,
@@ -1223,7 +1346,11 @@
           "zh": "测量与数量",
           "zh-tw": "測量與數量"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 975
       },
       {
         "level": 165,
@@ -1245,7 +1372,13 @@
           "zh": "植物与生长",
           "zh-tw": "植物與生長"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "plants-and-growth",
+        "volume": 1,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 6317
       },
       {
         "level": 170,
@@ -1267,7 +1400,16 @@
           "zh": "植物与生长 2",
           "zh-tw": "植物與生長 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          165
+        ],
+        "series": "plants-and-growth",
+        "volume": 2,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 5189
       },
       {
         "level": 172,
@@ -1289,7 +1431,38 @@
           "zh": "饮料",
           "zh-tw": "飲料"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 14918
+      },
+      {
+        "level": 173,
+        "name": {
+          "en": "Alcoholic Drinks",
+          "de": "Alkoholische Getränke",
+          "es": "Bebidas alcohólicas",
+          "es-419": "Bebidas alcohólicas",
+          "fr": "Boissons alcoolisées",
+          "it": "Bevande alcoliche",
+          "ja": "お酒",
+          "ko": "술",
+          "lt": "Alkoholiniai gėrimai",
+          "nl": "Alcoholische dranken",
+          "pt": "Bebidas alcoólicas",
+          "pt-br": "Bebidas alcoólicas",
+          "sv": "Alkoholhaltiga drycker",
+          "sw": "Vileo",
+          "zh": "酒类",
+          "zh-tw": "酒類"
+        },
+        "cefr": "B1",
+        "content_flags": [
+          "drugs"
+        ],
+        "freq_rank": 8170
       },
       {
         "level": 175,
@@ -1311,7 +1484,23 @@
           "zh": "拥有与给予",
           "zh-tw": "擁有與給予"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 8884
+      },
+      {
+        "level": 176,
+        "name": {
+          "en": "Money, Payments and Agreements"
+        },
+        "themes": [
+          "daily-life",
+          "travel",
+          "work"
+        ],
+        "freq_rank": 7190
       },
       {
         "level": 179,
@@ -1333,7 +1522,13 @@
           "zh": "材料与物质",
           "zh-tw": "材料與物質"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "series": "materials-and-substances",
+        "volume": 1,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 1830
       },
       {
         "level": 180,
@@ -1355,7 +1550,16 @@
           "zh": "材料和物质 2",
           "zh-tw": "材料和物質 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          179
+        ],
+        "series": "materials-and-substances",
+        "volume": 2,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 3681
       },
       {
         "level": 184,
@@ -1377,7 +1581,16 @@
           "zh": "材料与物质 3",
           "zh-tw": "材料與物質 3"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          180
+        ],
+        "series": "materials-and-substances",
+        "volume": 3,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 8614
       },
       {
         "level": 185,
@@ -1399,7 +1612,12 @@
           "zh": "电子产品和设备",
           "zh-tw": "電子產品和設備"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life",
+          "work"
+        ],
+        "freq_rank": 8033
       },
       {
         "level": 190,
@@ -1421,7 +1639,12 @@
           "zh": "服装与配饰 2",
           "zh-tw": "服裝與配件 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life",
+          "school"
+        ],
+        "freq_rank": 10748
       },
       {
         "level": 194,
@@ -1443,7 +1666,13 @@
           "zh": "日常用品 2",
           "zh-tw": "日常用品 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "series": "everyday-objects",
+        "volume": 1,
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 3652
       },
       {
         "level": 195,
@@ -1465,7 +1694,11 @@
           "zh": "家居用品和实用物品",
           "zh-tw": "家居用品和實用物品"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 4364
       },
       {
         "level": 196,
@@ -1487,7 +1720,10 @@
           "zh": "事件与过程",
           "zh-tw": "事件與過程"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "events-and-processes",
+        "volume": 1,
+        "freq_rank": 2765
       },
       {
         "level": 199,
@@ -1509,7 +1745,16 @@
           "zh": "日常用品 3",
           "zh-tw": "日常用品 3"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "prerequisites": [
+          194
+        ],
+        "series": "everyday-objects",
+        "volume": 2,
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 12996
       },
       {
         "level": 200,
@@ -1531,7 +1776,17 @@
           "zh": "日常用品 4",
           "zh-tw": "日常用品 4"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "prerequisites": [
+          199
+        ],
+        "series": "everyday-objects",
+        "volume": 3,
+        "themes": [
+          "daily-life",
+          "travel"
+        ],
+        "freq_rank": 6550
       },
       {
         "level": 204,
@@ -1553,7 +1808,11 @@
           "zh": "武器与战斗",
           "zh-tw": "武器與戰鬥"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "content_flags": [
+          "weapons"
+        ],
+        "freq_rank": 6016
       },
       {
         "level": 205,
@@ -1575,7 +1834,12 @@
           "zh": "工具和设备",
           "zh-tw": "工具和設備"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life",
+          "work"
+        ],
+        "freq_rank": 6624
       },
       {
         "level": 210,
@@ -1597,7 +1861,12 @@
           "zh": "交通工具 2",
           "zh-tw": "交通工具 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 8679
       },
       {
         "level": 214,
@@ -1626,7 +1895,26 @@
         "name": {
           "en": "Holidays and Events"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "heritage",
+          "daily-life",
+          "travel",
+          "school"
+        ],
+        "freq_rank": 9231
+      },
+      {
+        "level": 216,
+        "name": {
+          "en": "Appointments, Services and Scheduling"
+        },
+        "themes": [
+          "travel",
+          "daily-life",
+          "work"
+        ],
+        "freq_rank": 8110
       },
       {
         "level": 219,
@@ -1648,7 +1936,12 @@
           "zh": "地貌与自然景观",
           "zh-tw": "地形與自然景觀"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 6654
       },
       {
         "level": 220,
@@ -1670,7 +1963,11 @@
           "zh": "时期和时间",
           "zh-tw": "時期和時間"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 10439
       },
       {
         "level": 221,
@@ -1692,7 +1989,28 @@
           "zh": "抽象的思想与概念",
           "zh-tw": "抽象思想與概念"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "abstract-concepts",
+        "volume": 1,
+        "freq_rank": 1150
+      },
+      {
+        "level": 222,
+        "name": {
+          "en": "Ideas, Roles and Results"
+        },
+        "cefr": "B1",
+        "series": "ideas-roles-results",
+        "volume": 1,
+        "freq_rank": 5963
+      },
+      {
+        "level": 223,
+        "name": {
+          "en": "People, Things and Activities 2"
+        },
+        "cefr": "B1",
+        "freq_rank": 4243
       },
       {
         "level": 224,
@@ -1714,7 +2032,13 @@
           "zh": "单位与测量",
           "zh-tw": "單位與測量"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "travel",
+          "school",
+          "daily-life"
+        ],
+        "freq_rank": 8250
       },
       {
         "level": 225,
@@ -1736,7 +2060,11 @@
           "zh": "时间与时长",
           "zh-tw": "時間與時長"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 6249
       },
       {
         "level": 226,
@@ -1758,7 +2086,18 @@
           "zh": "时间和度量介词",
           "zh-tw": "時間和度量介詞"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 1147
+      },
+      {
+        "level": 227,
+        "name": {
+          "en": "Linking, Time and Degree Adverbs"
+        },
+        "freq_rank": 3784
       },
       {
         "level": 230,
@@ -1780,25 +2119,42 @@
           "zh": "交流、情感与发现",
           "zh-tw": "交流、情感與發現"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5793
       },
       {
         "level": 231,
         "name": {
           "en": "Countries"
-        }
+        },
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 4547
       },
       {
         "level": 232,
         "name": {
           "en": "Nationalities and Ethnicities"
-        }
+        },
+        "themes": [
+          "travel",
+          "school",
+          "heritage"
+        ],
+        "freq_rank": 11119
       },
       {
         "level": 233,
         "name": {
           "en": "Languages"
-        }
+        },
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 6110
       },
       {
         "level": 235,
@@ -1820,7 +2176,11 @@
           "zh": "世界城市",
           "zh-tw": "世界城市"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "themes": [
+          "travel"
+        ],
+        "freq_rank": 8487
       },
       {
         "level": 240,
@@ -1842,7 +2202,11 @@
           "zh": "美国各州",
           "zh-tw": "美國各州"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 7537
       },
       {
         "level": 245,
@@ -1864,7 +2228,12 @@
           "zh": "国家和大陆",
           "zh-tw": "國家和大洲"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 10715
       },
       {
         "level": 249,
@@ -1886,7 +2255,13 @@
           "zh": "地区与方向",
           "zh-tw": "地區與方向"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "regions-and-locations",
+        "volume": 1,
+        "themes": [
+          "travel"
+        ],
+        "freq_rank": 3554
       },
       {
         "level": 250,
@@ -1908,7 +2283,12 @@
           "zh": "位置和方向副词",
           "zh-tw": "位置和方向副詞"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 3638
       },
       {
         "level": 254,
@@ -1930,7 +2310,12 @@
           "zh": "世界地理与地点",
           "zh-tw": "世界地理與地點"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "travel",
+          "school"
+        ],
+        "freq_rank": 7687
       },
       {
         "level": 255,
@@ -1952,7 +2337,12 @@
           "zh": "道路与路线",
           "zh-tw": "道路與路線"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 6722
       },
       {
         "level": 260,
@@ -1974,7 +2364,11 @@
           "zh": "日常活动 2",
           "zh-tw": "日常活動 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 3395
       },
       {
         "level": 264,
@@ -1996,7 +2390,14 @@
           "zh": "体育与休闲活动",
           "zh-tw": "體育與休閒活動"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "sports-and-leisure-activities",
+        "volume": 1,
+        "themes": [
+          "daily-life",
+          "travel"
+        ],
+        "freq_rank": 7144
       },
       {
         "level": 265,
@@ -2018,7 +2419,8 @@
           "zh": "思想与观念",
           "zh-tw": "思想與觀念"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 3293
       },
       {
         "level": 266,
@@ -2040,7 +2442,17 @@
           "zh": "体育与休闲活动 2",
           "zh-tw": "體育與休閒活動 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "prerequisites": [
+          264
+        ],
+        "series": "sports-and-leisure-activities",
+        "volume": 2,
+        "themes": [
+          "daily-life",
+          "school"
+        ],
+        "freq_rank": 7157
       },
       {
         "level": 270,
@@ -2062,7 +2474,13 @@
           "zh": "抽象概念 2",
           "zh-tw": "抽象概念 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          221
+        ],
+        "series": "abstract-concepts",
+        "volume": 2,
+        "freq_rank": 1459
       },
       {
         "level": 274,
@@ -2084,7 +2502,10 @@
           "zh": "日常概念 3",
           "zh-tw": "日常概念 3"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "everyday-concepts",
+        "volume": 1,
+        "freq_rank": 2823
       },
       {
         "level": 275,
@@ -2106,7 +2527,13 @@
           "zh": "日常概念 4",
           "zh-tw": "日常概念 4"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          274
+        ],
+        "series": "everyday-concepts",
+        "volume": 2,
+        "freq_rank": 1628
       },
       {
         "level": 276,
@@ -2128,7 +2555,18 @@
           "zh": "数量与测量",
           "zh-tw": "數量與測量"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 3437
+      },
+      {
+        "level": 278,
+        "name": {
+          "en": "Farming and Livestock"
+        },
+        "themes": [
+          "heritage"
+        ],
+        "freq_rank": 7720
       },
       {
         "level": 279,
@@ -2150,7 +2588,15 @@
           "zh": "食物与烹饪 2",
           "zh-tw": "食物與烹飪 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "series": "food-and-cooking",
+        "volume": 1,
+        "themes": [
+          "daily-life",
+          "travel",
+          "school"
+        ],
+        "freq_rank": 4858
       },
       {
         "level": 280,
@@ -2172,7 +2618,18 @@
           "zh": "思想、权利与信念",
           "zh-tw": "思想、權利與信念"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 4098
+      },
+      {
+        "level": 281,
+        "name": {
+          "en": "Religions and Beliefs"
+        },
+        "themes": [
+          "heritage"
+        ],
+        "freq_rank": 8811
       },
       {
         "level": 285,
@@ -2194,7 +2651,13 @@
           "zh": "事件与过程 2",
           "zh-tw": "事件與過程 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          196
+        ],
+        "series": "events-and-processes",
+        "volume": 2,
+        "freq_rank": 2331
       },
       {
         "level": 289,
@@ -2216,7 +2679,13 @@
           "zh": "事件与过程 3",
           "zh-tw": "事件與過程 3"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          285
+        ],
+        "series": "events-and-processes",
+        "volume": 3,
+        "freq_rank": 11831
       },
       {
         "level": 290,
@@ -2238,7 +2707,13 @@
           "zh": "事件与过程 4",
           "zh-tw": "事件與過程 4"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          289
+        ],
+        "series": "events-and-processes",
+        "volume": 4,
+        "freq_rank": 5783
       },
       {
         "level": 295,
@@ -2260,7 +2735,24 @@
           "zh": "写作与交流",
           "zh-tw": "寫作與溝通"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "writing-and-communication",
+        "volume": 1,
+        "themes": [
+          "school",
+          "work"
+        ],
+        "freq_rank": 3508
+      },
+      {
+        "level": 296,
+        "name": {
+          "en": "Work and Employment"
+        },
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 5366
       },
       {
         "level": 299,
@@ -2282,7 +2774,11 @@
           "zh": "政府与社会",
           "zh-tw": "政府與社會"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 4056
       },
       {
         "level": 300,
@@ -2304,7 +2800,11 @@
           "zh": "生活、风险与健康",
           "zh-tw": "生活、風險與健康"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 3744
       },
       {
         "level": 302,
@@ -2325,21 +2825,35 @@
           "sw": "Mahusiano zaidi ya kifamilia",
           "zh": "更多家庭关系",
           "zh-tw": "更多家庭關係"
-        }
+        },
+        "themes": [
+          "heritage",
+          "school"
+        ],
+        "freq_rank": 14477
       },
       {
         "level": 303,
         "name": {
           "en": "More Complex Feelings"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "daily-life",
+          "school"
+        ],
+        "freq_rank": 8556
       },
       {
         "level": 304,
         "name": {
           "en": "Linking Clauses"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 1825
       },
       {
         "level": 305,
@@ -2361,7 +2875,14 @@
           "zh": "职业 2",
           "zh-tw": "職業 2"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "series": "jobs",
+        "volume": 1,
+        "themes": [
+          "work",
+          "school"
+        ],
+        "freq_rank": 10020
       },
       {
         "level": 309,
@@ -2383,7 +2904,11 @@
           "zh": "群体与社群",
           "zh-tw": "群體與社群"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 4481
       },
       {
         "level": 310,
@@ -2405,7 +2930,11 @@
           "zh": "人物与身份 2",
           "zh-tw": "人物與身分 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 3869
       },
       {
         "level": 311,
@@ -2427,7 +2956,27 @@
           "zh": "职业 3",
           "zh-tw": "職業 3"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          305
+        ],
+        "series": "jobs",
+        "volume": 2,
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 8471
+      },
+      {
+        "level": 312,
+        "name": {
+          "en": "Relationships and Social Interaction"
+        },
+        "themes": [
+          "daily-life",
+          "heritage"
+        ],
+        "freq_rank": 5791
       },
       {
         "level": 314,
@@ -2449,7 +2998,11 @@
           "zh": "化学与元素",
           "zh-tw": "化學與元素"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 4131
       },
       {
         "level": 315,
@@ -2471,7 +3024,12 @@
           "zh": "称谓与称呼",
           "zh-tw": "稱謂與稱呼"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "heritage",
+          "travel"
+        ],
+        "freq_rank": 5451
       },
       {
         "level": 318,
@@ -2493,7 +3051,13 @@
           "zh": "描述特征 2",
           "zh-tw": "描述特質 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "describing-qualities",
+        "volume": 1,
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 2956
       },
       {
         "level": 319,
@@ -2515,7 +3079,12 @@
           "zh": "日常动作动词",
           "zh-tw": "日常動作動詞"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "series": "everyday-action-verbs",
+        "volume": 1,
+        "themes": [
+          "daily-life"
+        ]
       },
       {
         "level": 320,
@@ -2537,7 +3106,13 @@
           "zh": "描述特征 3",
           "zh-tw": "描述特徵 3"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          318
+        ],
+        "series": "describing-qualities",
+        "volume": 2,
+        "freq_rank": 2162
       },
       {
         "level": 321,
@@ -2581,7 +3156,21 @@
           "zh": "频率副词",
           "zh-tw": "頻率副詞"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "freq_rank": 10164
+      },
+      {
+        "level": 324,
+        "name": {
+          "en": "Adverbs 2"
+        },
+        "cefr": "B1",
+        "prerequisites": [
+          105
+        ],
+        "series": "adverbs",
+        "volume": 2,
+        "freq_rank": 10249
       },
       {
         "level": 329,
@@ -2603,7 +3192,11 @@
           "zh": "学科与思想",
           "zh-tw": "學科與思想"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 4231
       },
       {
         "level": 330,
@@ -2625,7 +3218,42 @@
           "zh": "艺术与创作",
           "zh-tw": "藝術與創作"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 6251
+      },
+      {
+        "level": 331,
+        "name": {
+          "en": "Wild Mammals"
+        },
+        "cefr": "B2",
+        "freq_rank": 12190
+      },
+      {
+        "level": 332,
+        "name": {
+          "en": "Birds, Reptiles and Amphibians"
+        },
+        "cefr": "B2",
+        "freq_rank": 15282
+      },
+      {
+        "level": 333,
+        "name": {
+          "en": "Fish, Insects and Sea Creatures"
+        },
+        "cefr": "B2",
+        "freq_rank": 8690
+      },
+      {
+        "level": 334,
+        "name": {
+          "en": "Kinds of Animals"
+        },
+        "cefr": "B2"
       },
       {
         "level": 340,
@@ -2647,7 +3275,22 @@
           "zh": "生物学与生物",
           "zh-tw": "生物學與生物"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 9120
+      },
+      {
+        "level": 341,
+        "name": {
+          "en": "Digital Information and Access"
+        },
+        "themes": [
+          "daily-life",
+          "work"
+        ],
+        "freq_rank": 8183
       },
       {
         "level": 350,
@@ -2669,7 +3312,13 @@
           "zh": "地区与地点 2",
           "zh-tw": "地區與地點 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          249
+        ],
+        "series": "regions-and-locations",
+        "volume": 2,
+        "freq_rank": 7749
       },
       {
         "level": 355,
@@ -2691,7 +3340,13 @@
           "zh": "描述特征 4",
           "zh-tw": "描述特徵 4"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          320
+        ],
+        "series": "describing-qualities",
+        "volume": 3,
+        "freq_rank": 9122
       },
       {
         "level": 359,
@@ -2713,7 +3368,12 @@
           "zh": "性格特点 2",
           "zh-tw": "性格特質 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school",
+          "daily-life"
+        ],
+        "freq_rank": 9502
       },
       {
         "level": 360,
@@ -2735,7 +3395,8 @@
           "zh": "描述来源和用途",
           "zh-tw": "描述來源和用途"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 7646
       },
       {
         "level": 370,
@@ -2757,7 +3418,8 @@
           "zh": "形状与特性 2",
           "zh-tw": "形狀與特性 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 7642
       },
       {
         "level": 379,
@@ -2779,7 +3441,8 @@
           "zh": "描述状态与特质",
           "zh-tw": "描述狀態與特質"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 7518
       },
       {
         "level": 380,
@@ -2801,7 +3464,30 @@
           "zh": "数学与数量 2",
           "zh-tw": "數學與數量 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 9117
+      },
+      {
+        "level": 381,
+        "name": {
+          "en": "Science, Technology and Materials"
+        },
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 3576
+      },
+      {
+        "level": 383,
+        "name": {
+          "en": "Describing Appearance 2"
+        },
+        "cefr": "B2",
+        "freq_rank": 10606
       },
       {
         "level": 390,
@@ -2823,7 +3509,16 @@
           "zh": "思想与特质 2",
           "zh-tw": "思想與特質 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 11094
+      },
+      {
+        "level": 391,
+        "name": {
+          "en": "Ideas, Conditions and Roles"
+        },
+        "cefr": "B2",
+        "freq_rank": 4744
       },
       {
         "level": 400,
@@ -2845,7 +3540,16 @@
           "zh": "写作与交流 2",
           "zh-tw": "寫作與溝通 2"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          295
+        ],
+        "series": "writing-and-communication",
+        "volume": 2,
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 4349
       },
       {
         "level": 405,
@@ -2867,7 +3571,12 @@
           "zh": "体育与竞赛",
           "zh-tw": "體育與競賽"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "school",
+          "daily-life"
+        ],
+        "freq_rank": 14803
       },
       {
         "level": 406,
@@ -2889,7 +3598,11 @@
           "zh": "棋盘游戏",
           "zh-tw": "棋盤遊戲"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life"
+        ],
+        "freq_rank": 14557
       },
       {
         "level": 409,
@@ -2911,7 +3624,14 @@
           "zh": "食物和食材 3",
           "zh-tw": "食物和食材 3"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "series": "food-and-ingredients",
+        "volume": 1,
+        "themes": [
+          "daily-life",
+          "travel"
+        ],
+        "freq_rank": 13319
       },
       {
         "level": 410,
@@ -2933,7 +3653,17 @@
           "zh": "食物和食材 4",
           "zh-tw": "食物和食材 4"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "prerequisites": [
+          409
+        ],
+        "series": "food-and-ingredients",
+        "volume": 2,
+        "themes": [
+          "daily-life",
+          "travel"
+        ],
+        "freq_rank": 8421
       },
       {
         "level": 415,
@@ -2955,7 +3685,15 @@
           "zh": "日常动作动词 2",
           "zh-tw": "日常動作動詞 2"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          319
+        ],
+        "series": "everyday-action-verbs",
+        "volume": 2,
+        "themes": [
+          "daily-life"
+        ]
       },
       {
         "level": 416,
@@ -2977,7 +3715,8 @@
           "zh": "小零食和活动",
           "zh-tw": "小點心和活動"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 8468
       },
       {
         "level": 420,
@@ -2999,7 +3738,19 @@
           "zh": "数学与法律术语",
           "zh-tw": "數學與法律術語"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 8106
+      },
+      {
+        "level": 421,
+        "name": {
+          "en": "Law, Government and Society"
+        },
+        "cefr": "B2",
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 4032
       },
       {
         "level": 429,
@@ -3021,7 +3772,11 @@
           "zh": "时间与历史时期",
           "zh-tw": "時間與歷史時期"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 10176
       },
       {
         "level": 430,
@@ -3043,7 +3798,13 @@
           "zh": "描述特征 5",
           "zh-tw": "描述特質 5"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          355
+        ],
+        "series": "describing-qualities",
+        "volume": 4,
+        "freq_rank": 9822
       },
       {
         "level": 440,
@@ -3065,7 +3826,13 @@
           "zh": "语言与日常文件",
           "zh-tw": "語言與日常文件"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "travel",
+          "daily-life",
+          "work"
+        ],
+        "freq_rank": 8878
       },
       {
         "level": 445,
@@ -3087,7 +3854,10 @@
           "zh": "运动与活动",
           "zh-tw": "運動與活動"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "themes": [
+          "daily-life"
+        ]
       },
       {
         "level": 450,
@@ -3109,7 +3879,12 @@
           "zh": "疾病与药物",
           "zh-tw": "疾病與藥物"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "travel",
+          "daily-life"
+        ],
+        "freq_rank": 11146
       },
       {
         "level": 455,
@@ -3153,7 +3928,8 @@
           "zh": "影响与估算",
           "zh-tw": "影響與估算"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "freq_rank": 2811
       },
       {
         "level": 460,
@@ -3175,7 +3951,11 @@
           "zh": "字母、数字和符号",
           "zh-tw": "字母、數字和符號"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 6056
       },
       {
         "level": 469,
@@ -3197,7 +3977,13 @@
           "zh": "描述特征 6",
           "zh-tw": "描述特徵 6"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "prerequisites": [
+          430
+        ],
+        "series": "describing-qualities",
+        "volume": 5,
+        "freq_rank": 3395
       },
       {
         "level": 470,
@@ -3219,7 +4005,15 @@
           "zh": "创造与移动动词",
           "zh-tw": "創造與移動動詞"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "freq_rank": 6845
+      },
+      {
+        "level": 471,
+        "name": {
+          "en": "Making, Handling and Moving Verbs"
+        },
+        "cefr": "B2"
       },
       {
         "level": 475,
@@ -3241,7 +4035,11 @@
           "zh": "管理与变更",
           "zh-tw": "管理與變更"
         },
-        "cefr": "B1"
+        "cefr": "B1",
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 8528
       },
       {
         "level": 476,
@@ -3263,7 +4061,13 @@
           "zh": "事件与过程 5",
           "zh-tw": "事件與過程 5"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "prerequisites": [
+          290
+        ],
+        "series": "events-and-processes",
+        "volume": 5,
+        "freq_rank": 4049
       },
       {
         "level": 480,
@@ -3285,7 +4089,20 @@
           "zh": "表达与解释",
           "zh-tw": "表達與解釋"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "work"
+        ]
+      },
+      {
+        "level": 481,
+        "name": {
+          "en": "Formal Communication and Influence Verbs"
+        },
+        "cefr": "B2",
+        "themes": [
+          "work"
+        ]
       },
       {
         "level": 485,
@@ -3307,7 +4124,10 @@
           "zh": "官方事务动词",
           "zh-tw": "官方事務動詞"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "work"
+        ]
       },
       {
         "level": 486,
@@ -3329,7 +4149,11 @@
           "zh": "法律文件",
           "zh-tw": "法律文件"
         },
-        "cefr": "B2"
+        "cefr": "B2",
+        "themes": [
+          "work"
+        ],
+        "freq_rank": 5210
       },
       {
         "level": 490,
@@ -3351,17 +4175,21 @@
           "zh": "数字和序数词 2",
           "zh-tw": "數字和序數詞 2"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "themes": [
+          "school"
+        ],
+        "freq_rank": 16050
       }
     ]
   },
   "word_files": [
     {
       "id": "levels_1_5",
-      "filename": "b8edb6c438e8cf9305cf13dbdd06b095.json",
+      "filename": "c052bf364ecb58d66c0ab2635b088263.json",
       "display_name": "Levels 1-5",
       "type": "words",
-      "md5": "b8edb6c438e8cf9305cf13dbdd06b095",
+      "md5": "c052bf364ecb58d66c0ab2635b088263",
       "levels": [
         1,
         2,
@@ -3402,10 +4230,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "c921f490dd1b470a42927c548c4696d4.json",
+      "filename": "993aff14974b2797eaa35eb0f9a86825.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "c921f490dd1b470a42927c548c4696d4",
+      "md5": "993aff14974b2797eaa35eb0f9a86825",
       "levels": [
         6,
         7,
@@ -3451,10 +4279,10 @@
     },
     {
       "id": "levels_11_15",
-      "filename": "1027490c8c6208b6cec07bc23b1dd117.json",
+      "filename": "9075155e501a7d554492749a4b4ac7d7.json",
       "display_name": "Levels 11-15",
       "type": "words",
-      "md5": "1027490c8c6208b6cec07bc23b1dd117",
+      "md5": "9075155e501a7d554492749a4b4ac7d7",
       "levels": [
         11,
         12,
@@ -3487,10 +4315,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "fdb9c9a0c2679dcf23fd166eb80e25b9.json",
+      "filename": "48569c73da34f72b4f28aa4bb48c1041.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "fdb9c9a0c2679dcf23fd166eb80e25b9",
+      "md5": "48569c73da34f72b4f28aa4bb48c1041",
       "levels": [
         16,
         17,
@@ -3537,10 +4365,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "53955d0cae62ede7c979b97c8096d24e.json",
+      "filename": "e94c7b65db8ae08e9d248f9d74fe83d4.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "53955d0cae62ede7c979b97c8096d24e",
+      "md5": "e94c7b65db8ae08e9d248f9d74fe83d4",
       "levels": [
         21,
         22,
@@ -3580,10 +4408,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "59eaa38fd0d5677b26dd3fc621e2429f.json",
+      "filename": "5a9b030ebef134e2af8de5f67a17c270.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "59eaa38fd0d5677b26dd3fc621e2429f",
+      "md5": "5a9b030ebef134e2af8de5f67a17c270",
       "levels": [
         26,
         27,
@@ -3620,10 +4448,10 @@
     },
     {
       "id": "levels_100_124",
-      "filename": "b8b24dd33311ec883f714f90a7f3929d.json",
+      "filename": "701100f63cbc1be6c4b37c00605248ce.json",
       "display_name": "Levels 100-124",
       "type": "words",
-      "md5": "b8b24dd33311ec883f714f90a7f3929d",
+      "md5": "701100f63cbc1be6c4b37c00605248ce",
       "levels": [
         100,
         101,
@@ -3652,44 +4480,82 @@
         124
       ],
       "required": true,
-      "word_count": 194,
+      "word_count": 570,
       "groups": [
+        "Abstract Condition",
+        "Activity",
         "Adverb Other",
+        "Aesthetic",
         "Appliance",
+        "Approximation",
+        "Artwork/Artifact",
+        "Assessment",
+        "Attitude",
+        "Belief and Culture",
+        "Bodily State",
+        "Body Part",
         "Building Part",
         "Building/Structure",
         "Change",
+        "Chemical / Physical",
+        "Collection of Things",
+        "Color",
         "Communication",
+        "Communication/Information",
         "Completeness",
+        "Condition",
         "Destruction Action",
         "Directional Movement",
+        "Duration",
         "Electronic Device",
         "Emotion",
         "Emotion/Feeling",
+        "Emotional State",
+        "Epistemic",
         "Family Relation",
+        "Focus",
+        "Frequency",
         "Furniture",
+        "Humans",
+        "Importance",
+        "Indefinite Quantity",
         "Intensity",
         "Interjection Other",
         "Kitchenware",
+        "Legal",
+        "Linguistic",
         "Location",
         "Mental State",
+        "Origin",
         "Path/Infrastructure",
         "Pattern and texture",
+        "Personal Quality",
         "Physical Action",
         "Physical Property",
         "Place Name",
+        "Process/Event",
+        "Purpose",
+        "Quality",
+        "Quality/Attribute",
+        "Sequence",
         "Shape",
         "Size",
         "Small Movable Object",
-        "Style"
+        "Social Institution",
+        "Social Interaction",
+        "Spatial Division",
+        "Spatial Orientation",
+        "Style",
+        "Temporal Status",
+        "Viewpoint"
       ]
     },
     {
       "id": "levels_125_149",
-      "filename": "975607a92635389b736150542bfc8cca.json",
+      "filename": "1a64d5f19cc7dc3df0beed2da41d5df7.json",
       "display_name": "Levels 125-149",
       "type": "words",
-      "md5": "975607a92635389b736150542bfc8cca",
+      "md5": "1a64d5f19cc7dc3df0beed2da41d5df7",
       "levels": [
         125,
         126,
@@ -3718,47 +4584,64 @@
         149
       ],
       "required": true,
-      "word_count": 190,
+      "word_count": 367,
       "groups": [
         "Abstract Condition",
         "Activity",
+        "Aesthetic",
+        "Animal Grouping",
         "Animals",
+        "Attitude",
         "Biological Type",
         "Bodily Function",
         "Bodily State",
         "Body Part",
+        "Building Part",
         "Celestial Object",
         "Change",
         "Communication",
+        "Communication/Information",
         "Condition",
+        "Destruction Action",
         "Development",
         "Directional Movement",
         "Disease/Condition",
         "Duration",
+        "Emotional State",
         "Existence",
         "Humans",
+        "Interjection Other",
+        "Knowledge Domain",
         "Material/Substance",
         "Medication/Remedy",
         "Mental State",
         "Mythical Creature",
         "Natural Feature",
         "Natural Object",
+        "Natural Process",
         "Path/Infrastructure",
         "Physical Action",
         "Physical Phenomenon",
         "Physical Property",
         "Process/Event",
+        "Purpose",
+        "Quality",
+        "Quality/Attribute",
         "Rule-Defined Action",
+        "Size",
+        "Social Interaction",
         "Stative Relation",
-        "Technology/Digital"
+        "Tactic",
+        "Technology/Digital",
+        "Viewpoint"
       ]
     },
     {
       "id": "levels_150_174",
-      "filename": "ff9356a7e4f0b94202728546dc8d247a.json",
+      "filename": "dad84369b3b346eb6dd53d05702662d6.json",
       "display_name": "Levels 150-174",
       "type": "words",
-      "md5": "ff9356a7e4f0b94202728546dc8d247a",
+      "md5": "dad84369b3b346eb6dd53d05702662d6",
       "levels": [
         150,
         151,
@@ -3787,34 +4670,46 @@
         174
       ],
       "required": true,
-      "word_count": 182,
+      "word_count": 380,
       "groups": [
         "Animal Grouping",
+        "Aspectual",
         "Beverage",
         "Body Part",
         "Change",
         "Communication",
+        "Communication/Information",
         "Destruction Action",
         "Development",
+        "Directional Movement",
         "Emotional State",
         "Existence",
+        "Mental Construct",
         "Mental State",
         "Natural Feature",
         "Natural Object",
         "Physical Action",
         "Physical Phenomenon",
+        "Physical Property",
         "Plant Part",
         "Plants",
+        "Possession",
+        "Preposition Other",
+        "Quality",
+        "Quality/Attribute",
         "Quantitative Concept",
-        "Social Interaction"
+        "Size",
+        "Social Interaction",
+        "Stative Relation",
+        "Viewpoint"
       ]
     },
     {
       "id": "levels_175_199",
-      "filename": "b70b816731bccdd5f974f2e8954080f8.json",
+      "filename": "b4b0298ab5818a4f02b8c8906b4de02f.json",
       "display_name": "Levels 175-199",
       "type": "words",
-      "md5": "b70b816731bccdd5f974f2e8954080f8",
+      "md5": "b4b0298ab5818a4f02b8c8906b4de02f",
       "levels": [
         175,
         176,
@@ -3843,11 +4738,16 @@
         199
       ],
       "required": true,
-      "word_count": 286,
+      "word_count": 430,
       "groups": [
+        "Abstract Condition",
+        "Activity",
         "Change",
         "Clothing/Accessory",
+        "Collection of Things",
         "Communication",
+        "Communication/Information",
+        "Condition",
         "Destruction Action",
         "Development",
         "Electronic Device",
@@ -3857,6 +4757,7 @@
         "Kitchenware",
         "Legal Concept",
         "Machine Part",
+        "Material",
         "Material/Substance",
         "Means of Payment",
         "Mental State",
@@ -3871,15 +4772,17 @@
         "Quality",
         "Small Movable Object",
         "Social Institution",
-        "Sports/Game Equipment"
+        "Spatial Division",
+        "Sports/Game Equipment",
+        "Symbolic Element"
       ]
     },
     {
       "id": "levels_200_224",
-      "filename": "d5f7792bd30fd7bcd3c47ce02df5cad4.json",
+      "filename": "b52fe102ab2253da97d5b1433bc67062.json",
       "display_name": "Levels 200-224",
       "type": "words",
-      "md5": "d5f7792bd30fd7bcd3c47ce02df5cad4",
+      "md5": "b52fe102ab2253da97d5b1433bc67062",
       "levels": [
         200,
         201,
@@ -3908,28 +4811,41 @@
         224
       ],
       "required": true,
-      "word_count": 282,
+      "word_count": 539,
       "groups": [
         "Abstract Condition",
         "Activity",
         "Artwork/Artifact",
+        "Belief and Culture",
+        "Body Part",
+        "Building/Structure",
         "Celestial Object",
         "Change",
+        "Collection of Things",
         "Communication",
         "Communication/Information",
         "Concept/Idea",
         "Creation Action",
         "Directional Movement",
+        "Electronic Device",
         "Existence",
         "Financial Ledger Entry",
         "Group of People",
+        "Humans",
         "Importance",
         "Kitchenware",
+        "Legal",
+        "Legal Concept",
         "Legal Document",
         "Machine Part",
+        "Material/Substance",
+        "Means of Payment",
+        "Mental Construct",
         "Mental State",
+        "Microscopic Entity",
         "Natural Feature",
         "Natural Object",
+        "Participant Role",
         "Path/Infrastructure",
         "Perception",
         "Physical Action",
@@ -3938,11 +4854,18 @@
         "Place Name",
         "Possession",
         "Process/Event",
+        "Purpose",
         "Quality",
+        "Quality/Attribute",
         "Rule-Defined Action",
         "Small Movable Object",
+        "Social Institution",
+        "Social Interaction",
         "Specific Time",
+        "Spiritual Being",
         "Sports/Game Equipment",
+        "Symbolic Element",
+        "Tactic",
         "Temporal Name",
         "Time Period",
         "Tool",
@@ -3953,10 +4876,10 @@
     },
     {
       "id": "levels_225_249",
-      "filename": "0d7f3895d403193a01d184412bbc96b1.json",
+      "filename": "f2f4e6ee990c882bf5c977f1c7dd29f2.json",
       "display_name": "Levels 225-249",
       "type": "words",
-      "md5": "0d7f3895d403193a01d184412bbc96b1",
+      "md5": "f2f4e6ee990c882bf5c977f1c7dd29f2",
       "levels": [
         225,
         226,
@@ -3985,11 +4908,13 @@
         249
       ],
       "required": true,
-      "word_count": 376,
+      "word_count": 455,
       "groups": [
+        "Activity",
         "Approximation",
         "City",
         "Communication",
+        "Communication/Information",
         "Completeness",
         "Conjunction Other",
         "Connective",
@@ -4001,6 +4926,7 @@
         "Epistemic",
         "Focus",
         "Geographic Place",
+        "Humans",
         "Indefinite Frequency",
         "Intensity",
         "Language",
@@ -4016,17 +4942,20 @@
         "Region",
         "Relative Time",
         "Sequence",
+        "Social Interaction",
         "Spatial Division",
+        "Spatial Orientation",
         "Specific Time",
-        "Style"
+        "Style",
+        "Temporal Status"
       ]
     },
     {
       "id": "levels_250_274",
-      "filename": "a0dbf5f8437ea02f76209aa9c685996c.json",
+      "filename": "c1fd74a190cd34cd33b6091444764347.json",
       "display_name": "Levels 250-274",
       "type": "words",
-      "md5": "a0dbf5f8437ea02f76209aa9c685996c",
+      "md5": "c1fd74a190cd34cd33b6091444764347",
       "levels": [
         250,
         251,
@@ -4055,10 +4984,12 @@
         274
       ],
       "required": true,
-      "word_count": 237,
+      "word_count": 354,
       "groups": [
         "Activity",
         "Change",
+        "Collection of Things",
+        "Communication/Information",
         "Concept/Idea",
         "Creation Action",
         "Destruction Action",
@@ -4066,6 +4997,7 @@
         "Emotional State",
         "Financial Ledger Entry",
         "Geographic Place",
+        "Humans",
         "Location",
         "Mental Construct",
         "Mental State",
@@ -4077,15 +5009,18 @@
         "Physical Phenomenon",
         "Place Name",
         "Possession",
+        "Pronoun Other",
+        "Quality",
+        "Rule-Defined Action",
         "Spatial Division"
       ]
     },
     {
       "id": "levels_275_299",
-      "filename": "0cd7aef51a5ab794874cd23c488abe1d.json",
+      "filename": "8a6d38c63da8ae6358e00557955181fc.json",
       "display_name": "Levels 275-299",
       "type": "words",
-      "md5": "0cd7aef51a5ab794874cd23c488abe1d",
+      "md5": "8a6d38c63da8ae6358e00557955181fc",
       "levels": [
         275,
         276,
@@ -4114,7 +5049,7 @@
         299
       ],
       "required": true,
-      "word_count": 412,
+      "word_count": 623,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -4128,6 +5063,7 @@
         "Communication",
         "Communication/Information",
         "Concept/Idea",
+        "Condition",
         "Creation Action",
         "Destruction Action",
         "Development",
@@ -4140,8 +5076,11 @@
         "Linguistic Concept",
         "Material/Substance",
         "Mathematical Concept",
+        "Mental Construct",
+        "Mental State",
         "Natural Object",
         "Occupation",
+        "Organization Name",
         "Perception",
         "Personal Quality",
         "Physical Action",
@@ -4150,12 +5089,20 @@
         "Plant Part",
         "Possession",
         "Process/Event",
+        "Pronoun Other",
+        "Purpose",
         "Quality",
         "Quality/Attribute",
         "Quantitative Concept",
+        "Rule-Defined Event",
         "Small Movable Object",
         "Social Institution",
         "Social Interaction",
+        "Spatial Division",
+        "Spiritual Being",
+        "Stative Relation",
+        "Symbolic Element",
+        "Technique",
         "Temporal Status",
         "Time Period",
         "Vehicle"
@@ -4163,10 +5110,10 @@
     },
     {
       "id": "levels_300_324",
-      "filename": "7385883fe6c355ec2dd5c7456117a87f.json",
+      "filename": "4ab71df14d30bad6e9093378240559b5.json",
       "display_name": "Levels 300-324",
       "type": "words",
-      "md5": "7385883fe6c355ec2dd5c7456117a87f",
+      "md5": "4ab71df14d30bad6e9093378240559b5",
       "levels": [
         300,
         301,
@@ -4195,28 +5142,36 @@
         324
       ],
       "required": true,
-      "word_count": 421,
+      "word_count": 729,
       "groups": [
         "Abstract Condition",
         "Activity",
+        "Attitude",
+        "Belief and Culture",
         "Change",
         "Chemical Compound",
         "Communication",
         "Communication/Information",
         "Concept/Idea",
+        "Condition",
         "Conjunction Other",
+        "Connective",
+        "Definite Frequency",
         "Destruction Action",
         "Development",
         "Directional Movement",
         "Emotion",
         "Emotion/Feeling",
         "Emotional State",
+        "Epistemic",
         "Family Relation",
         "Financial Ledger Entry",
+        "Frequency",
         "Group of People",
         "Honorific",
         "Humans",
         "Indefinite Frequency",
+        "Intensity",
         "Material/Substance",
         "Mental Construct",
         "Mental State",
@@ -4230,18 +5185,22 @@
         "Physical Property",
         "Possession",
         "Process/Event",
+        "Purpose",
         "Quality",
+        "Sequence",
         "Social Institution",
         "Social Interaction",
-        "Style"
+        "Style",
+        "Symbolic Element",
+        "Viewpoint"
       ]
     },
     {
       "id": "levels_325_349",
-      "filename": "6a9954080046eb5ada12e65e3e1a5ccc.json",
+      "filename": "83bd7a080cb5f517a6ee02cb6a114210.json",
       "display_name": "Levels 325-349",
       "type": "words",
-      "md5": "6a9954080046eb5ada12e65e3e1a5ccc",
+      "md5": "83bd7a080cb5f517a6ee02cb6a114210",
       "levels": [
         325,
         326,
@@ -4270,17 +5229,20 @@
         349
       ],
       "required": true,
-      "word_count": 165,
+      "word_count": 286,
       "groups": [
         "Abstract Condition",
         "Activity",
         "Aesthetic",
+        "Animals",
         "Artwork/Artifact",
         "Assessment",
         "Biological Type",
+        "Collection of Things",
         "Communication",
         "Communication/Information",
         "Concept/Idea",
+        "Condition",
         "Creation Action",
         "Creative Work",
         "Destruction Action",
@@ -4300,6 +5262,8 @@
         "Manner Movement",
         "Mathematical Concept",
         "Natural Feature",
+        "Occupation",
+        "Participant Role",
         "Perception",
         "Personal Quality",
         "Physical Action",
@@ -4309,6 +5273,7 @@
         "Process/Event",
         "Purpose",
         "Quality",
+        "Quality/Attribute",
         "Rule-Defined Action",
         "Size",
         "Spatial Orientation",
@@ -4319,10 +5284,10 @@
     },
     {
       "id": "levels_350_374",
-      "filename": "f5f7afdbf900eb9b084099e9857570be.json",
+      "filename": "50aaf7e08ab872ba0eba438cf97b4850.json",
       "display_name": "Levels 350-374",
       "type": "words",
-      "md5": "f5f7afdbf900eb9b084099e9857570be",
+      "md5": "50aaf7e08ab872ba0eba438cf97b4850",
       "levels": [
         350,
         351,
@@ -4351,13 +5316,15 @@
         374
       ],
       "required": true,
-      "word_count": 180,
+      "word_count": 333,
       "groups": [
         "Abstract Condition",
         "Activity",
         "Aesthetic",
         "Artwork/Artifact",
+        "Assessment",
         "Belief and Culture",
+        "Color",
         "Communication/Information",
         "Concept/Idea",
         "Condition",
@@ -4381,6 +5348,7 @@
         "Purpose",
         "Quality",
         "Quality/Attribute",
+        "Sensory Quality",
         "Shape",
         "Social Institution",
         "Spatial Division",
@@ -4391,10 +5359,10 @@
     },
     {
       "id": "levels_375_399",
-      "filename": "0a2c2da331403088e26566b6faf0986f.json",
+      "filename": "a1907842f167896d1de6685ced6ab1ef.json",
       "display_name": "Levels 375-399",
       "type": "words",
-      "md5": "0a2c2da331403088e26566b6faf0986f",
+      "md5": "a1907842f167896d1de6685ced6ab1ef",
       "levels": [
         375,
         376,
@@ -4423,44 +5391,68 @@
         399
       ],
       "required": true,
-      "word_count": 93,
+      "word_count": 271,
       "groups": [
         "Abstract Condition",
         "Activity",
         "Aesthetic",
+        "Animals",
         "Belief and Culture",
+        "Bodily State",
+        "Body Part",
         "Building/Structure",
         "Chemical / Physical",
+        "Chemical Compound",
+        "Clothing/Accessory",
+        "Collection of Things",
+        "Color",
+        "Communication/Information",
         "Concept/Idea",
         "Condition",
         "Creation Action",
+        "Creative Work",
         "Disease/Condition",
         "Duration",
         "Emotion/Feeling",
         "Financial Ledger Entry",
+        "Geographic Place",
         "Humans",
         "Importance",
+        "Knowledge Domain",
         "Legal",
+        "Linguistic",
+        "Material/Substance",
         "Mathematical Concept",
         "Mental Construct",
+        "Microscopic Entity",
         "Mythical Creature",
+        "Natural Feature",
         "Occupation",
+        "Pattern and texture",
         "Physical Phenomenon",
         "Physical Property",
         "Process/Event",
         "Purpose",
         "Quality",
+        "Quality/Attribute",
         "Quantitative Concept",
+        "Shape",
         "Size",
-        "Temporal Status"
+        "Spatial Division",
+        "Spatial Orientation",
+        "Spiritual Being",
+        "Technology/Digital",
+        "Temporal Status",
+        "Time Period",
+        "Vehicle"
       ]
     },
     {
       "id": "levels_400_424",
-      "filename": "ca77236c0057ce4cc3aeda659fd3095b.json",
+      "filename": "19634ade183eb77d3d7a310d0a0e1058.json",
       "display_name": "Levels 400-424",
       "type": "words",
-      "md5": "ca77236c0057ce4cc3aeda659fd3095b",
+      "md5": "19634ade183eb77d3d7a310d0a0e1058",
       "levels": [
         400,
         401,
@@ -4489,7 +5481,7 @@
         424
       ],
       "required": true,
-      "word_count": 315,
+      "word_count": 410,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -4506,16 +5498,21 @@
         "Disease/Condition",
         "Electronic Device",
         "Existence",
+        "Financial Ledger Entry",
         "Food",
         "Geographic Place",
         "Group of People",
         "Humans",
         "Importance",
         "Indefinite Quantity",
+        "Knowledge Domain",
         "Legal",
+        "Legal Concept",
+        "Legal Document",
         "Manner Movement",
         "Material",
         "Mathematical",
+        "Mathematical Concept",
         "Medication/Remedy",
         "Mental State",
         "Occupation",
@@ -4532,6 +5529,7 @@
         "Quality/Attribute",
         "Rule-Defined Action",
         "Rule-Defined Event",
+        "Sensory Quality",
         "Size",
         "Small Movable Object",
         "Social Institution",
@@ -4543,10 +5541,10 @@
     },
     {
       "id": "levels_425_449",
-      "filename": "79828ef022df30e4b067e29b6d7f2666.json",
+      "filename": "f989ccad3c69a4cae49dc24354869b23.json",
       "display_name": "Levels 425-449",
       "type": "words",
-      "md5": "79828ef022df30e4b067e29b6d7f2666",
+      "md5": "f989ccad3c69a4cae49dc24354869b23",
       "levels": [
         425,
         426,
@@ -4575,24 +5573,30 @@
         449
       ],
       "required": true,
-      "word_count": 82,
+      "word_count": 175,
       "groups": [
+        "Biological Type",
         "Communication/Information",
         "Financial Ledger Entry",
         "Group of People",
+        "Indefinite Quantity",
+        "Linguistic",
+        "Linguistic Concept",
         "Manner Movement",
         "Physical Phenomenon",
         "Quality",
+        "Relative Time",
         "Sequence",
+        "Symbolic Element",
         "Temporal Status"
       ]
     },
     {
       "id": "levels_450_474",
-      "filename": "cffaf5fc1ddcd872a36302185300e049.json",
+      "filename": "93f3d5138521c3d9174e49734ad441c6.json",
       "display_name": "Levels 450-474",
       "type": "words",
-      "md5": "cffaf5fc1ddcd872a36302185300e049",
+      "md5": "93f3d5138521c3d9174e49734ad441c6",
       "levels": [
         450,
         451,
@@ -4621,8 +5625,10 @@
         474
       ],
       "required": true,
-      "word_count": 154,
+      "word_count": 283,
       "groups": [
+        "Activity",
+        "Change",
         "Clothing/Accessory",
         "Collection of Things",
         "Communication",
@@ -4634,7 +5640,9 @@
         "Disease/Condition",
         "Emotion/Feeling",
         "Emotional State",
+        "Existence",
         "Legal Concept",
+        "Manner Movement",
         "Medication/Remedy",
         "Mental Construct",
         "Mental State",
@@ -4648,16 +5656,17 @@
         "Quantitative Concept",
         "Spatial Division",
         "Sports/Game Equipment",
+        "Stative Relation",
         "Symbolic Element",
         "Tool"
       ]
     },
     {
       "id": "levels_475_499",
-      "filename": "ad12b03a32beb3d3428f35c183e039ba.json",
+      "filename": "1198f00a698c7a2ecb4071e449073143.json",
       "display_name": "Levels 475-499",
       "type": "words",
-      "md5": "ad12b03a32beb3d3428f35c183e039ba",
+      "md5": "1198f00a698c7a2ecb4071e449073143",
       "levels": [
         475,
         476,
@@ -4686,21 +5695,26 @@
         499
       ],
       "required": true,
-      "word_count": 182,
+      "word_count": 264,
       "groups": [
+        "Activity",
         "Cardinal",
         "Change",
         "Communication",
         "Creation Action",
         "Development",
+        "Emotional State",
         "Existence",
         "Legal Document",
         "Mental State",
         "Ordinal",
+        "Perception",
         "Physical Action",
         "Possession",
         "Process/Event",
-        "Rule-Defined Action"
+        "Pronoun Other",
+        "Rule-Defined Action",
+        "Social Interaction"
       ]
     }
   ],
