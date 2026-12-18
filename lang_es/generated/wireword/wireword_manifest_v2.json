@@ -2,7 +2,7 @@
   "version": 1,
   "language": "spanish",
   "language_code": "es",
-  "generated_at": "2026-11-10T02:26:41Z",
+  "generated_at": "2026-12-18T19:11:24Z",
   "config": {
     "audio_prefix": "/staging",
     "available_voices": [
@@ -91,7 +91,8 @@
           "zh": "基础：食物、衣服和地点",
           "zh-tw": "基礎：食物、衣服和地點"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1411
       },
       {
         "level": 2,
@@ -113,7 +114,8 @@
           "zh": "基础：物品、动物和交通工具",
           "zh-tw": "基礎：物品、動物和交通工具"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1827
       },
       {
         "level": 3,
@@ -135,7 +137,8 @@
           "zh": "身体、颜色、情绪和基本动词",
           "zh-tw": "身體、顏色、情緒和基本動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1024
       },
       {
         "level": 4,
@@ -157,7 +160,8 @@
           "zh": "数字和形状",
           "zh-tw": "數字和形狀"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2191
       },
       {
         "level": 5,
@@ -179,7 +183,8 @@
           "zh": "人物、家庭与日常活动",
           "zh-tw": "人物、家庭與日常活動"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 734
       },
       {
         "level": 6,
@@ -201,7 +206,8 @@
           "zh": "虚词、时间和问候语",
           "zh-tw": "虛詞、時間和問候語"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 220
       },
       {
         "level": 7,
@@ -223,7 +229,8 @@
           "zh": "食物、饮料和烹饪",
           "zh-tw": "食物、飲料和烹飪"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1975
       },
       {
         "level": 8,
@@ -245,7 +252,8 @@
           "zh": "年龄、身体部位和日常动词",
           "zh-tw": "年齡、身體部位和日常動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1442
       },
       {
         "level": 9,
@@ -267,7 +275,8 @@
           "zh": "感受、职业和建筑",
           "zh-tw": "感受、職業和建築"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1027
       },
       {
         "level": 10,
@@ -289,7 +298,8 @@
           "zh": "地点、交流与方位词",
           "zh-tw": "地點、溝通與方位詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 146
       },
       {
         "level": 11,
@@ -311,7 +321,8 @@
           "zh": "描述、疑问词和连接词",
           "zh-tw": "描述、疑問詞和連接詞"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 468
       },
       {
         "level": 12,
@@ -333,7 +344,8 @@
           "zh": "序数词和形状",
           "zh-tw": "序數詞和形狀"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5699
       },
       {
         "level": 13,
@@ -355,7 +367,8 @@
           "zh": "日常情绪",
           "zh-tw": "日常情緒"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5485
       },
       {
         "level": 14,
@@ -377,7 +390,8 @@
           "zh": "日常描述",
           "zh-tw": "日常描述"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 914
       },
       {
         "level": 15,
@@ -399,7 +413,8 @@
           "zh": "国家、国籍、语言和族群",
           "zh-tw": "國家、國籍、語言和族群"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1737
       },
       {
         "level": 16,
@@ -421,7 +436,8 @@
           "zh": "描述人的性格",
           "zh-tw": "描述人的性格"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 3939
       },
       {
         "level": 17,
@@ -443,7 +459,8 @@
           "zh": "大小、质量和状态",
           "zh-tw": "大小、品質和狀態"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 990
       },
       {
         "level": 18,
@@ -465,7 +482,8 @@
           "zh": "大家庭、代词和条件",
           "zh-tw": "大家庭、代名詞和條件"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1693
       },
       {
         "level": 19,
@@ -487,7 +505,8 @@
           "zh": "学校与学习",
           "zh-tw": "學校與學習"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1130
       },
       {
         "level": 20,
@@ -509,7 +528,8 @@
           "zh": "购物与金钱",
           "zh-tw": "購物與金錢"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2300
       },
       {
         "level": 21,
@@ -531,7 +551,8 @@
           "zh": "星期和月份",
           "zh-tw": "星期和月份"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1222
       },
       {
         "level": 22,
@@ -553,7 +574,8 @@
           "zh": "时间、季节与顺序",
           "zh-tw": "時間、季節與順序"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 917
       },
       {
         "level": 23,
@@ -576,8 +598,7 @@
           "zh-tw": "地點、頻率與程度"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 340
       },
       {
         "level": 24,
@@ -600,8 +621,7 @@
           "zh-tw": "建築、房間與維修"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2129
       },
       {
         "level": 25,
@@ -624,8 +644,7 @@
           "zh-tw": "家具、電器與家居用品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4026
       },
       {
         "level": 26,
@@ -648,8 +667,7 @@
           "zh-tw": "城鎮生活與旅行"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4384
       },
       {
         "level": 27,
@@ -672,8 +690,7 @@
           "zh-tw": "服裝與顏色"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 3840
       },
       {
         "level": 28,
@@ -696,8 +713,7 @@
           "zh-tw": "動物與植物"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2201
       },
       {
         "level": 29,
@@ -720,8 +736,7 @@
           "zh-tw": "活動與日常物品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2005
       },
       {
         "level": 30,
@@ -744,18 +759,17 @@
           "zh-tw": "職業和城市場所"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4221
       }
     ]
   },
   "word_files": [
     {
       "id": "levels_1_5",
-      "filename": "79e329f67246399f98d958ac2ab10e8c.json",
+      "filename": "fc855131e5272af5d4bad0da729469a1.json",
       "display_name": "Levels 1-5",
       "type": "words",
-      "md5": "79e329f67246399f98d958ac2ab10e8c",
+      "md5": "fc855131e5272af5d4bad0da729469a1",
       "levels": [
         1,
         2,
@@ -796,10 +810,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "271830b76d3460e28cc545dbdb00780f.json",
+      "filename": "ab7d873c8b02682f5c13d459eaf1834c.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "271830b76d3460e28cc545dbdb00780f",
+      "md5": "ab7d873c8b02682f5c13d459eaf1834c",
       "levels": [
         6,
         7,
@@ -808,7 +822,7 @@
         10
       ],
       "required": true,
-      "word_count": 181,
+      "word_count": 182,
       "groups": [
         "Adverb Other",
         "Beverage",
@@ -838,6 +852,7 @@
         "Preposition Other",
         "Pronoun Other",
         "Relative Time",
+        "Spatial Division",
         "Specific Time",
         "Style",
         "Time Period"
@@ -845,10 +860,10 @@
     },
     {
       "id": "levels_11_15",
-      "filename": "f524ab89696c941323c4f73d238d1d6a.json",
+      "filename": "6861d49e58b1d2683e1d0de417a5a68e.json",
       "display_name": "Levels 11-15",
       "type": "words",
-      "md5": "f524ab89696c941323c4f73d238d1d6a",
+      "md5": "6861d49e58b1d2683e1d0de417a5a68e",
       "levels": [
         11,
         12,
@@ -881,10 +896,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "5476e22d0731e9fa5a066a610ec88add.json",
+      "filename": "437c348a5bb6654d43f9f118e4bf8e31.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "5476e22d0731e9fa5a066a610ec88add",
+      "md5": "437c348a5bb6654d43f9f118e4bf8e31",
       "levels": [
         16,
         17,
@@ -893,7 +908,7 @@
         20
       ],
       "required": true,
-      "word_count": 160,
+      "word_count": 161,
       "groups": [
         "Activity",
         "Adverb Other",
@@ -931,10 +946,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "f393488d834b15775c8b07fcc1daf683.json",
+      "filename": "6052d5fba67b15d6a4c3bec17197b07a.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "f393488d834b15775c8b07fcc1daf683",
+      "md5": "6052d5fba67b15d6a4c3bec17197b07a",
       "levels": [
         21,
         22,
@@ -943,7 +958,7 @@
         25
       ],
       "required": true,
-      "word_count": 167,
+      "word_count": 169,
       "groups": [
         "Adverb Other",
         "Appliance",
@@ -967,6 +982,7 @@
         "Relative Time",
         "Sequence",
         "Small Movable Object",
+        "Spatial Orientation",
         "Specific Time",
         "Temporal Name",
         "Time Period"
@@ -974,10 +990,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "869ceaf023ff9d4e7639a451315e8bb3.json",
+      "filename": "51f4c5820be57be9fe512f168bc80b95.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "869ceaf023ff9d4e7639a451315e8bb3",
+      "md5": "51f4c5820be57be9fe512f168bc80b95",
       "levels": [
         26,
         27,
@@ -1016,11 +1032,11 @@
   "sentence_files": [
     {
       "id": "sentences",
-      "filename": "d057393a9e320ea677896cc0aa79ae1d.json",
+      "filename": "daaeab2916a9dbe7986bbf2aa216183c.json",
       "display_name": "Practice Sentences",
       "description": "Sentences for context-based learning",
       "type": "sentences",
-      "md5": "d057393a9e320ea677896cc0aa79ae1d",
+      "md5": "daaeab2916a9dbe7986bbf2aa216183c",
       "required": false
     }
   ],

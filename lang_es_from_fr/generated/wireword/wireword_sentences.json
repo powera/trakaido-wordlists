@@ -362,7 +362,7 @@
       "linked_words": [
         {
           "guid": "A19_021",
-          "grammatical_form": null
+          "grammatical_form": "verb/es_1p_imperfect"
         },
         {
           "guid": "V01_041",
@@ -15773,11 +15773,11 @@
         },
         {
           "guid": "V01_041",
-          "grammatical_form": null
+          "grammatical_form": "verb/es_2s_imperative"
         },
         {
           "guid": "V04_005",
-          "grammatical_form": null
+          "grammatical_form": "verb/es_2s_imperative"
         }
       ],
       "minimum_level": 22

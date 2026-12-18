@@ -2,7 +2,7 @@
   "version": 1,
   "language": "spanish",
   "language_code": "es",
-  "generated_at": "2026-11-03T18:56:16Z",
+  "generated_at": "2026-12-18T19:11:39Z",
   "source_language": "chinese",
   "source_language_code": "zh",
   "config": {
@@ -93,7 +93,8 @@
           "zh": "基础：食物、衣服和地点",
           "zh-tw": "基礎：食物、衣服和地點"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1411
       },
       {
         "level": 2,
@@ -115,7 +116,8 @@
           "zh": "基础：物品、动物和交通工具",
           "zh-tw": "基礎：物品、動物和交通工具"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1827
       },
       {
         "level": 3,
@@ -137,7 +139,8 @@
           "zh": "身体、颜色、情绪和基本动词",
           "zh-tw": "身體、顏色、情緒和基本動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1024
       },
       {
         "level": 4,
@@ -159,7 +162,8 @@
           "zh": "数字和形状",
           "zh-tw": "數字和形狀"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2191
       },
       {
         "level": 5,
@@ -181,7 +185,8 @@
           "zh": "人物、家庭与日常活动",
           "zh-tw": "人物、家庭與日常活動"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 734
       },
       {
         "level": 6,
@@ -203,7 +208,8 @@
           "zh": "虚词、时间和问候语",
           "zh-tw": "虛詞、時間和問候語"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 220
       },
       {
         "level": 7,
@@ -225,7 +231,8 @@
           "zh": "食物、饮料和烹饪",
           "zh-tw": "食物、飲料和烹飪"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1975
       },
       {
         "level": 8,
@@ -247,29 +254,31 @@
           "zh": "年龄、身体部位和日常动词",
           "zh-tw": "年齡、身體部位和日常動詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1442
       },
       {
         "level": 9,
         "name": {
-          "en": "Needs and Feelings",
-          "de": "Bedürfnisse und Gefühle",
-          "es": "Necesidades y emociones",
-          "es-419": "Necesidades y emociones",
-          "fr": "Besoins et émotions",
-          "it": "Bisogni ed emozioni",
-          "ja": "欲求と感情",
-          "ko": "욕구와 감정",
-          "lt": "Poreikiai ir jausmai",
-          "nl": "Behoeften en gevoelens",
-          "pt": "Necessidades e emoções",
-          "pt-br": "Necessidades e emoções",
-          "sv": "Behov och känslor",
-          "sw": "Mahitaji na hisia",
-          "zh": "需求与感受",
-          "zh-tw": "需求與感受"
+          "en": "Feelings, Jobs and Buildings",
+          "de": "Gefühle, Berufe und Gebäude",
+          "es": "Sentimientos, profesiones y edificios",
+          "es-419": "Sentimientos, profesiones y edificios",
+          "fr": "Sentiments, métiers et bâtiments",
+          "it": "Sentimenti, mestieri ed edifici",
+          "ja": "気持ち、仕事、建物",
+          "ko": "감정, 직업, 건물",
+          "lt": "Jausmai, profesijos ir pastatai",
+          "nl": "Gevoelens, beroepen en gebouwen",
+          "pt": "Sentimentos, profissões e edifícios",
+          "pt-br": "Sentimentos, profissões e prédios",
+          "sv": "Känslor, yrken och byggnader",
+          "sw": "Hisia, kazi na majengo",
+          "zh": "感受、职业和建筑",
+          "zh-tw": "感受、職業和建築"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1027
       },
       {
         "level": 10,
@@ -291,7 +300,8 @@
           "zh": "地点、交流与方位词",
           "zh-tw": "地點、溝通與方位詞"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 146
       },
       {
         "level": 11,
@@ -313,7 +323,8 @@
           "zh": "描述、疑问词和连接词",
           "zh-tw": "描述、疑問詞和連接詞"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 468
       },
       {
         "level": 12,
@@ -335,7 +346,8 @@
           "zh": "序数词和形状",
           "zh-tw": "序數詞和形狀"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5699
       },
       {
         "level": 13,
@@ -357,7 +369,8 @@
           "zh": "日常情绪",
           "zh-tw": "日常情緒"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 5485
       },
       {
         "level": 14,
@@ -379,7 +392,8 @@
           "zh": "日常描述",
           "zh-tw": "日常描述"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 914
       },
       {
         "level": 15,
@@ -401,7 +415,8 @@
           "zh": "国家、国籍、语言和族群",
           "zh-tw": "國家、國籍、語言和族群"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1737
       },
       {
         "level": 16,
@@ -423,7 +438,8 @@
           "zh": "描述人的性格",
           "zh-tw": "描述人的性格"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 3939
       },
       {
         "level": 17,
@@ -445,7 +461,8 @@
           "zh": "大小、质量和状态",
           "zh-tw": "大小、品質和狀態"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 990
       },
       {
         "level": 18,
@@ -467,7 +484,8 @@
           "zh": "大家庭、代词和条件",
           "zh-tw": "大家庭、代名詞和條件"
         },
-        "cefr": "A2"
+        "cefr": "A2",
+        "freq_rank": 1693
       },
       {
         "level": 19,
@@ -489,7 +507,8 @@
           "zh": "学校与学习",
           "zh-tw": "學校與學習"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1130
       },
       {
         "level": 20,
@@ -511,7 +530,8 @@
           "zh": "购物与金钱",
           "zh-tw": "購物與金錢"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 2300
       },
       {
         "level": 21,
@@ -533,7 +553,8 @@
           "zh": "星期和月份",
           "zh-tw": "星期和月份"
         },
-        "cefr": "A1"
+        "cefr": "A1",
+        "freq_rank": 1222
       },
       {
         "level": 22,
@@ -555,7 +576,8 @@
           "zh": "时间、季节与顺序",
           "zh-tw": "時間、季節與順序"
         },
-        "cefr": "A1.2"
+        "cefr": "A1.2",
+        "freq_rank": 917
       },
       {
         "level": 23,
@@ -578,8 +600,7 @@
           "zh-tw": "地點、頻率與程度"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 340
       },
       {
         "level": 24,
@@ -602,8 +623,7 @@
           "zh-tw": "建築、房間與維修"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2129
       },
       {
         "level": 25,
@@ -626,8 +646,7 @@
           "zh-tw": "家具、電器與家居用品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4026
       },
       {
         "level": 26,
@@ -650,8 +669,7 @@
           "zh-tw": "城鎮生活與旅行"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4384
       },
       {
         "level": 27,
@@ -674,8 +692,7 @@
           "zh-tw": "服裝與顏色"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 3840
       },
       {
         "level": 28,
@@ -698,8 +715,7 @@
           "zh-tw": "動物與植物"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2201
       },
       {
         "level": 29,
@@ -722,42 +738,40 @@
           "zh-tw": "活動與日常物品"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 2005
       },
       {
         "level": 30,
         "name": {
-          "en": "Jobs",
-          "de": "Berufe",
-          "es": "Profesiones",
-          "es-419": "Profesiones",
-          "fr": "Métiers",
-          "it": "Professioni",
-          "ja": "職業",
-          "ko": "직업",
-          "lt": "Profesijos",
-          "nl": "Beroepen",
-          "pt": "Profissões",
-          "pt-br": "Profissões",
-          "sv": "Yrken",
-          "sw": "Kazi na taaluma",
-          "zh": "职业",
-          "zh-tw": "職業"
+          "en": "Jobs and Places in Town",
+          "de": "Berufe und Orte in der Stadt",
+          "es": "Profesiones y lugares de la ciudad",
+          "es-419": "Profesiones y lugares de la ciudad",
+          "fr": "Métiers et lieux en ville",
+          "it": "Mestieri e luoghi in città",
+          "ja": "仕事と街の場所",
+          "ko": "직업과 동네 장소",
+          "lt": "Profesijos ir vietos mieste",
+          "nl": "Beroepen en plaatsen in de stad",
+          "pt": "Profissões e lugares na cidade",
+          "pt-br": "Profissões e lugares na cidade",
+          "sv": "Yrken och platser i staden",
+          "sw": "Kazi na maeneo ya mjini",
+          "zh": "职业和城市场所",
+          "zh-tw": "職業和城市場所"
         },
         "cefr": "A2",
-        "cefr_estimate_method": "manual_curriculum_review",
-        "cefr_estimate_rationale": "Working whole-unit vocabulary estimate; individual words and senses vary. A2 for everyday concrete vocabulary and basic movement; B1 for expanded topic vocabulary; B2 for the abstract thinking, evaluation and interpretation vocabulary at L150."
+        "freq_rank": 4221
       }
     ]
   },
   "word_files": [
     {
       "id": "levels_1_5",
-      "filename": "e9e9950e911c5f5384ac4a167dfd841b.json",
+      "filename": "d10c08a5b64377c6e5e5cf8a509ee180.json",
       "display_name": "Levels 1-5",
       "type": "words",
-      "md5": "e9e9950e911c5f5384ac4a167dfd841b",
+      "md5": "d10c08a5b64377c6e5e5cf8a509ee180",
       "levels": [
         1,
         2,
@@ -766,7 +780,7 @@
         5
       ],
       "required": true,
-      "word_count": 188,
+      "word_count": 180,
       "groups": [
         "Interjection Other",
         "交流/信息",
@@ -789,7 +803,6 @@
         "方向性移动",
         "服装/配饰",
         "物理属性",
-        "职业",
         "质量",
         "身体动作",
         "身体部位",
@@ -799,10 +812,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "42c197318963aabe61c70715626bdd41.json",
+      "filename": "06889fa3643184b23f43a6c59dcfe73b.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "42c197318963aabe61c70715626bdd41",
+      "md5": "06889fa3643184b23f43a6c59dcfe73b",
       "levels": [
         6,
         7,
@@ -811,7 +824,7 @@
         10
       ],
       "required": true,
-      "word_count": 173,
+      "word_count": 182,
       "groups": [
         "Adverb Other",
         "Conjunction Other",
@@ -838,6 +851,8 @@
         "时间段",
         "物理属性",
         "相对时间",
+        "空间划分",
+        "职业",
         "自然地貌",
         "身体动作",
         "身体部位",
@@ -847,10 +862,10 @@
     },
     {
       "id": "levels_11_15",
-      "filename": "707c7477187ff2848c141f78499dfcec.json",
+      "filename": "6890b8bdbef4ad1399d65fbc400cb564.json",
       "display_name": "Levels 11-15",
       "type": "words",
-      "md5": "707c7477187ff2848c141f78499dfcec",
+      "md5": "6890b8bdbef4ad1399d65fbc400cb564",
       "levels": [
         11,
         12,
@@ -859,7 +874,7 @@
         15
       ],
       "required": true,
-      "word_count": 151,
+      "word_count": 150,
       "groups": [
         "Adverb Other",
         "Conjunction Other",
@@ -883,10 +898,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "d06c7b453e08da77e2a2f21a9aee98ce.json",
+      "filename": "44887e9d9034abe76093ca8ae97c5ffa.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "d06c7b453e08da77e2a2f21a9aee98ce",
+      "md5": "44887e9d9034abe76093ca8ae97c5ffa",
       "levels": [
         16,
         17,
@@ -895,10 +910,9 @@
         20
       ],
       "required": true,
-      "word_count": 163,
+      "word_count": 161,
       "groups": [
         "Adverb Other",
-        "Determiner Other",
         "Preposition Other",
         "Pronoun Other",
         "个人品质",
@@ -934,10 +948,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "515995aa6b9bedc6bb0d8880e038ab49.json",
+      "filename": "074bdc25f202501d0a65db7262e42510.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "515995aa6b9bedc6bb0d8880e038ab49",
+      "md5": "074bdc25f202501d0a65db7262e42510",
       "levels": [
         21,
         22,
@@ -946,9 +960,10 @@
         25
       ],
       "required": true,
-      "word_count": 161,
+      "word_count": 169,
       "groups": [
         "Adverb Other",
+        "Determiner Other",
         "Preposition Other",
         "位置",
         "具体时间",
@@ -968,6 +983,7 @@
         "时间段",
         "相对时间",
         "程度",
+        "空间方位",
         "艺术品/文物",
         "身体动作",
         "道路/基础设施",
@@ -976,10 +992,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "e92615bb4a0e1b1f5bdade35a5c3d3a4.json",
+      "filename": "94935a7a68135d0bae90f043a164f361.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "e92615bb4a0e1b1f5bdade35a5c3d3a4",
+      "md5": "94935a7a68135d0bae90f043a164f361",
       "levels": [
         26,
         27,
@@ -988,7 +1004,7 @@
         30
       ],
       "required": true,
-      "word_count": 141,
+      "word_count": 149,
       "groups": [
         "交流",
         "交通工具",
@@ -1018,11 +1034,11 @@
   "sentence_files": [
     {
       "id": "sentences",
-      "filename": "c482028afb5248752192a1b6451029a9.json",
+      "filename": "a3cf9a202960b7570ace32f2eecc6abf.json",
       "display_name": "Practice Sentences",
       "description": "Sentences for context-based learning",
       "type": "sentences",
-      "md5": "c482028afb5248752192a1b6451029a9",
+      "md5": "a3cf9a202960b7570ace32f2eecc6abf",
       "required": false
     }
   ],
