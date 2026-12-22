@@ -2,7 +2,7 @@
   "version": 1,
   "language": "lithuanian",
   "language_code": "lt",
-  "generated_at": "2026-12-20T21:00:03Z",
+  "generated_at": "2026-12-22T16:42:12Z",
   "config": {
     "audio_prefix": "/staging",
     "available_voices": [
@@ -1639,7 +1639,7 @@
           "en": "Describing Appearance"
         },
         "cefr": "B1",
-        "freq_rank": 13318
+        "freq_rank": 13549
       },
       {
         "level": 105,
@@ -1674,7 +1674,7 @@
         "cefr": "B1",
         "series": "describing-qualifying-words",
         "volume": 1,
-        "freq_rank": 8622
+        "freq_rank": 8647
       },
       {
         "level": 109,
@@ -1864,7 +1864,7 @@
           "en": "Wild Animals and Birds"
         },
         "cefr": "B1",
-        "freq_rank": 13994
+        "freq_rank": 13970
       },
       {
         "level": 127,
@@ -1937,7 +1937,7 @@
           "travel",
           "daily-life"
         ],
-        "freq_rank": 10101
+        "freq_rank": 10054
       },
       {
         "level": 135,
@@ -2440,7 +2440,7 @@
         "themes": [
           "daily-life"
         ],
-        "freq_rank": 5436
+        "freq_rank": 5314
       },
       {
         "level": 195,
@@ -2682,7 +2682,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 7708
+        "freq_rank": 7453
       },
       {
         "level": 219,
@@ -2911,7 +2911,7 @@
           "school",
           "heritage"
         ],
-        "freq_rank": 11113
+        "freq_rank": 11143
       },
       {
         "level": 233,
@@ -3358,7 +3358,7 @@
         "themes": [
           "heritage"
         ],
-        "freq_rank": 8332
+        "freq_rank": 8457
       },
       {
         "level": 279,
@@ -3411,7 +3411,7 @@
           "zh-tw": "思想、權利與信念"
         },
         "cefr": "B2",
-        "freq_rank": 4137
+        "freq_rank": 4094
       },
       {
         "level": 281,
@@ -4050,7 +4050,7 @@
           "en": "Fish, Insects and Sea Creatures"
         },
         "cefr": "B2",
-        "freq_rank": 14623
+        "freq_rank": 15368
       },
       {
         "level": 334,
@@ -4058,7 +4058,7 @@
           "en": "Kinds of Animals"
         },
         "cefr": "B2",
-        "freq_rank": 11664
+        "freq_rank": 11888
       },
       {
         "level": 340,
@@ -4095,7 +4095,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 8178
+        "freq_rank": 8057
       },
       {
         "level": 350,
@@ -4303,7 +4303,7 @@
           "en": "Describing Appearance 2"
         },
         "cefr": "B2",
-        "freq_rank": 15355
+        "freq_rank": 15564
       },
       {
         "level": 384,
@@ -4659,7 +4659,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 9392
+        "freq_rank": 9610
       },
       {
         "level": 445,
@@ -4723,7 +4723,7 @@
         "content_flags": [
           "drugs"
         ],
-        "freq_rank": 14261
+        "freq_rank": 13792
       },
       {
         "level": 455,
@@ -5069,10 +5069,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "a803291f0f8aed43203368a3d4c31e62.json",
+      "filename": "cb77ee977038d20a7679835968a865f3.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "a803291f0f8aed43203368a3d4c31e62",
+      "md5": "cb77ee977038d20a7679835968a865f3",
       "levels": [
         6,
         7,
@@ -5155,10 +5155,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "576e3bb713a66f9f2fe4ff3fc43b4318.json",
+      "filename": "9cd823abc9b4236521984236b023c2c0.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "576e3bb713a66f9f2fe4ff3fc43b4318",
+      "md5": "9cd823abc9b4236521984236b023c2c0",
       "levels": [
         16,
         17,
@@ -5167,7 +5167,7 @@
         20
       ],
       "required": true,
-      "word_count": 160,
+      "word_count": 161,
       "groups": [
         "Activity",
         "Adverb Other",
@@ -5205,10 +5205,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "c0a6d21271af509f00bc0dd28de849a8.json",
+      "filename": "9ec65b9006970ce7d9d191f7e56b6993.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "c0a6d21271af509f00bc0dd28de849a8",
+      "md5": "9ec65b9006970ce7d9d191f7e56b6993",
       "levels": [
         21,
         22,
@@ -5249,10 +5249,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "bf7cc39f4a9130649a699e26ef3d27c0.json",
+      "filename": "965d210c0e2aa6d843a79abd34f6ddc7.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "bf7cc39f4a9130649a699e26ef3d27c0",
+      "md5": "965d210c0e2aa6d843a79abd34f6ddc7",
       "levels": [
         26,
         27,
@@ -5289,10 +5289,10 @@
     },
     {
       "id": "levels_100_124",
-      "filename": "c04bb5a5cfc4b264a48f1c8b17168177.json",
+      "filename": "12320f95299fd5d141869c8b5f7c0710.json",
       "display_name": "Levels 100-124",
       "type": "words",
-      "md5": "c04bb5a5cfc4b264a48f1c8b17168177",
+      "md5": "12320f95299fd5d141869c8b5f7c0710",
       "levels": [
         100,
         101,
@@ -5321,7 +5321,7 @@
         124
       ],
       "required": true,
-      "word_count": 588,
+      "word_count": 594,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5333,6 +5333,7 @@
         "Assessment",
         "Attitude",
         "Belief and Culture",
+        "Biological Type",
         "Bodily State",
         "Body Part",
         "Building Part",
@@ -5395,10 +5396,10 @@
     },
     {
       "id": "levels_125_149",
-      "filename": "7e1ca247e602afe49706b3e11dc7e4a4.json",
+      "filename": "7c3d7082fd939072734de90aad1004ab.json",
       "display_name": "Levels 125-149",
       "type": "words",
-      "md5": "7e1ca247e602afe49706b3e11dc7e4a4",
+      "md5": "7c3d7082fd939072734de90aad1004ab",
       "levels": [
         125,
         126,
@@ -5427,7 +5428,7 @@
         149
       ],
       "required": true,
-      "word_count": 390,
+      "word_count": 398,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5483,10 +5484,10 @@
     },
     {
       "id": "levels_150_174",
-      "filename": "3d814c9c9995bcf001a4617873be0ff7.json",
+      "filename": "c45e5d839885818667f325398122df27.json",
       "display_name": "Levels 150-174",
       "type": "words",
-      "md5": "3d814c9c9995bcf001a4617873be0ff7",
+      "md5": "c45e5d839885818667f325398122df27",
       "levels": [
         150,
         151,
@@ -5515,7 +5516,7 @@
         174
       ],
       "required": true,
-      "word_count": 424,
+      "word_count": 431,
       "groups": [
         "Animal Grouping",
         "Aspectual",
@@ -5557,10 +5558,10 @@
     },
     {
       "id": "levels_175_199",
-      "filename": "7d56959f46be0aa59da316141bc917ba.json",
+      "filename": "fdb5874c058a8adc893b39c4d0f8e1e9.json",
       "display_name": "Levels 175-199",
       "type": "words",
-      "md5": "7d56959f46be0aa59da316141bc917ba",
+      "md5": "fdb5874c058a8adc893b39c4d0f8e1e9",
       "levels": [
         175,
         176,
@@ -5589,7 +5590,7 @@
         199
       ],
       "required": true,
-      "word_count": 469,
+      "word_count": 473,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5601,6 +5602,7 @@
         "Communication",
         "Communication/Information",
         "Condition",
+        "Creation Action",
         "Destruction Action",
         "Development",
         "Electronic Device",
@@ -5635,10 +5637,10 @@
     },
     {
       "id": "levels_200_224",
-      "filename": "3bea122fa8b38e97f130014468fd8dde.json",
+      "filename": "efe633cfb32db7b48871b5fea44d394b.json",
       "display_name": "Levels 200-224",
       "type": "words",
-      "md5": "3bea122fa8b38e97f130014468fd8dde",
+      "md5": "efe633cfb32db7b48871b5fea44d394b",
       "levels": [
         200,
         201,
@@ -5667,7 +5669,7 @@
         224
       ],
       "required": true,
-      "word_count": 668,
+      "word_count": 680,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5748,10 +5750,10 @@
     },
     {
       "id": "levels_225_249",
-      "filename": "ea7bbacadc71005bcd7d21799e49cc1b.json",
+      "filename": "9fd40767373f3b5c2d626eae1a46d0df.json",
       "display_name": "Levels 225-249",
       "type": "words",
-      "md5": "ea7bbacadc71005bcd7d21799e49cc1b",
+      "md5": "9fd40767373f3b5c2d626eae1a46d0df",
       "levels": [
         225,
         226,
@@ -5780,7 +5782,7 @@
         249
       ],
       "required": true,
-      "word_count": 563,
+      "word_count": 573,
       "groups": [
         "Activity",
         "Approximation",
@@ -5826,10 +5828,10 @@
     },
     {
       "id": "levels_250_274",
-      "filename": "2034fa935ff4ec1ebeb5f45813d104b6.json",
+      "filename": "c843fe2c655ed9418b8ea256ada36d76.json",
       "display_name": "Levels 250-274",
       "type": "words",
-      "md5": "2034fa935ff4ec1ebeb5f45813d104b6",
+      "md5": "c843fe2c655ed9418b8ea256ada36d76",
       "levels": [
         250,
         251,
@@ -5858,7 +5860,7 @@
         274
       ],
       "required": true,
-      "word_count": 412,
+      "word_count": 420,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5877,6 +5879,7 @@
         "Financial Ledger Entry",
         "Geographic Place",
         "Humans",
+        "Legal Document",
         "Location",
         "Manner Movement",
         "Mental Construct",
@@ -5901,10 +5904,10 @@
     },
     {
       "id": "levels_275_299",
-      "filename": "d72f28e019e10545e103cfd83399cad8.json",
+      "filename": "9662f13cbfe02b08d1fc89edd06157eb.json",
       "display_name": "Levels 275-299",
       "type": "words",
-      "md5": "d72f28e019e10545e103cfd83399cad8",
+      "md5": "9662f13cbfe02b08d1fc89edd06157eb",
       "levels": [
         275,
         276,
@@ -5933,7 +5936,7 @@
         299
       ],
       "required": true,
-      "word_count": 708,
+      "word_count": 731,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5961,6 +5964,7 @@
         "Food",
         "Group of People",
         "Humans",
+        "Knowledge Domain",
         "Linguistic Concept",
         "Manner Movement",
         "Material/Substance",
@@ -6003,10 +6007,10 @@
     },
     {
       "id": "levels_300_324",
-      "filename": "77858d6b88ccbb89530eb79a69a09733.json",
+      "filename": "1459c336628c21774c400a8d71da139d.json",
       "display_name": "Levels 300-324",
       "type": "words",
-      "md5": "77858d6b88ccbb89530eb79a69a09733",
+      "md5": "1459c336628c21774c400a8d71da139d",
       "levels": [
         300,
         301,
@@ -6035,7 +6039,7 @@
         324
       ],
       "required": true,
-      "word_count": 990,
+      "word_count": 1008,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6111,10 +6115,10 @@
     },
     {
       "id": "levels_325_349",
-      "filename": "38b1adfd12d50f2ebd8f0dbbdf842f99.json",
+      "filename": "2400f21a34e60fcc05e2e91bf896fb51.json",
       "display_name": "Levels 325-349",
       "type": "words",
-      "md5": "38b1adfd12d50f2ebd8f0dbbdf842f99",
+      "md5": "2400f21a34e60fcc05e2e91bf896fb51",
       "levels": [
         325,
         326,
@@ -6143,7 +6147,7 @@
         349
       ],
       "required": true,
-      "word_count": 356,
+      "word_count": 371,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6181,6 +6185,7 @@
         "Manner Movement",
         "Mathematical Concept",
         "Mental Construct",
+        "Mental State",
         "Microscopic Entity",
         "Natural Feature",
         "Occupation",
@@ -6211,10 +6216,10 @@
     },
     {
       "id": "levels_350_374",
-      "filename": "686d8adaa115e507955ba3b651fb97c9.json",
+      "filename": "eb918856f06e7c8e62874a687c327bdb.json",
       "display_name": "Levels 350-374",
       "type": "words",
-      "md5": "686d8adaa115e507955ba3b651fb97c9",
+      "md5": "eb918856f06e7c8e62874a687c327bdb",
       "levels": [
         350,
         351,
@@ -6243,7 +6248,7 @@
         374
       ],
       "required": true,
-      "word_count": 367,
+      "word_count": 371,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6279,6 +6284,7 @@
         "Sensory Quality",
         "Shape",
         "Size",
+        "Small Movable Object",
         "Social Institution",
         "Spatial Division",
         "Spatial Orientation",
@@ -6288,10 +6294,10 @@
     },
     {
       "id": "levels_375_399",
-      "filename": "768eb2fed53cef1c7bc820aaad21de5e.json",
+      "filename": "30dec04e99585d962b2ca6106f736055.json",
       "display_name": "Levels 375-399",
       "type": "words",
-      "md5": "768eb2fed53cef1c7bc820aaad21de5e",
+      "md5": "30dec04e99585d962b2ca6106f736055",
       "levels": [
         375,
         376,
@@ -6320,7 +6326,7 @@
         399
       ],
       "required": true,
-      "word_count": 318,
+      "word_count": 337,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6384,10 +6390,10 @@
     },
     {
       "id": "levels_400_424",
-      "filename": "b2222089082caa774e6d107de33f8a4d.json",
+      "filename": "9dd100da1e43a97351ea58775f20aa82.json",
       "display_name": "Levels 400-424",
       "type": "words",
-      "md5": "b2222089082caa774e6d107de33f8a4d",
+      "md5": "9dd100da1e43a97351ea58775f20aa82",
       "levels": [
         400,
         401,
@@ -6416,11 +6422,12 @@
         424
       ],
       "required": true,
-      "word_count": 488,
+      "word_count": 495,
       "groups": [
         "Abstract Condition",
         "Activity",
         "Artwork/Artifact",
+        "Beverage",
         "Building Part",
         "Building/Structure",
         "Change",
@@ -6483,10 +6490,10 @@
     },
     {
       "id": "levels_425_449",
-      "filename": "730debaad43646e83506ac4996217cac.json",
+      "filename": "e368a4446114ac398544effee33157dd.json",
       "display_name": "Levels 425-449",
       "type": "words",
-      "md5": "730debaad43646e83506ac4996217cac",
+      "md5": "e368a4446114ac398544effee33157dd",
       "levels": [
         425,
         426,
@@ -6515,7 +6522,7 @@
         449
       ],
       "required": true,
-      "word_count": 510,
+      "word_count": 512,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6585,10 +6592,10 @@
     },
     {
       "id": "levels_450_474",
-      "filename": "363c64ad1875c162dedccdcd22c58acf.json",
+      "filename": "efd9e01e88b942c7f727abe500a82db2.json",
       "display_name": "Levels 450-474",
       "type": "words",
-      "md5": "363c64ad1875c162dedccdcd22c58acf",
+      "md5": "efd9e01e88b942c7f727abe500a82db2",
       "levels": [
         450,
         451,
@@ -6617,7 +6624,7 @@
         474
       ],
       "required": true,
-      "word_count": 351,
+      "word_count": 359,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6664,10 +6671,10 @@
     },
     {
       "id": "levels_475_499",
-      "filename": "073b28fd389cdb78edd4ccf5338c9606.json",
+      "filename": "79508dbe1db5a4c5c947decd13b69254.json",
       "display_name": "Levels 475-499",
       "type": "words",
-      "md5": "073b28fd389cdb78edd4ccf5338c9606",
+      "md5": "79508dbe1db5a4c5c947decd13b69254",
       "levels": [
         475,
         476,
@@ -6696,7 +6703,7 @@
         499
       ],
       "required": true,
-      "word_count": 318,
+      "word_count": 326,
       "groups": [
         "Activity",
         "Aspectual",

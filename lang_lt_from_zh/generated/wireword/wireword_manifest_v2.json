@@ -2,7 +2,7 @@
   "version": 1,
   "language": "lithuanian",
   "language_code": "lt",
-  "generated_at": "2026-12-18T19:11:12Z",
+  "generated_at": "2026-12-22T16:43:59Z",
   "source_language": "chinese",
   "source_language_code": "zh",
   "config": {
@@ -95,6 +95,773 @@
           "1p": "mes",
           "2p": "jūs",
           "3p": "jie/jos"
+        }
+      }
+    },
+    "groups": {
+      "adjective": {
+        "aesthetic": {
+          "name": {
+            "en": "Appearance and style"
+          }
+        },
+        "assessment": {
+          "name": {
+            "en": "Judgments and opinions"
+          }
+        },
+        "belief_cultural": {
+          "name": {
+            "en": "Religion and culture"
+          }
+        },
+        "biological_type": {
+          "name": {
+            "en": "Describing living things"
+          }
+        },
+        "bodily_state": {
+          "name": {
+            "en": "How the body feels"
+          }
+        },
+        "chemical_physical": {
+          "name": {
+            "en": "Physical and chemical properties"
+          }
+        },
+        "color": {
+          "name": {
+            "en": "Colors"
+          }
+        },
+        "condition": {
+          "name": {
+            "en": "Describing condition"
+          }
+        },
+        "duration": {
+          "name": {
+            "en": "How long something lasts"
+          }
+        },
+        "emotion": {
+          "name": {
+            "en": "Feelings (adjectives)"
+          }
+        },
+        "frequency": {
+          "name": {
+            "en": "How common or frequent"
+          }
+        },
+        "importance": {
+          "name": {
+            "en": "Importance and rank"
+          }
+        },
+        "indefinite_quantity": {
+          "name": {
+            "en": "How much or how many"
+          }
+        },
+        "legal": {
+          "name": {
+            "en": "Laws and rights"
+          }
+        },
+        "linguistic": {
+          "name": {
+            "en": "Describing language and speech"
+          }
+        },
+        "location": {
+          "name": {
+            "en": "Describing locations"
+          }
+        },
+        "material": {
+          "name": {
+            "en": "What things are made of"
+          }
+        },
+        "mathematical": {
+          "name": {
+            "en": "Describing numbers and patterns"
+          }
+        },
+        "origin": {
+          "name": {
+            "en": "Where things come from"
+          }
+        },
+        "pattern_texture": {
+          "name": {
+            "en": "Patterns and textures"
+          }
+        },
+        "personal_quality": {
+          "name": {
+            "en": "Personality and character"
+          }
+        },
+        "physical_property": {
+          "name": {
+            "en": "Physical features"
+          }
+        },
+        "purpose": {
+          "name": {
+            "en": "What things are used for"
+          }
+        },
+        "quality": {
+          "name": {
+            "en": "How good or bad something is"
+          }
+        },
+        "sensory_quality": {
+          "name": {
+            "en": "Tastes, smells and sounds"
+          }
+        },
+        "sequence": {
+          "name": {
+            "en": "Order and sequence"
+          }
+        },
+        "shape": {
+          "name": {
+            "en": "Describing shapes"
+          }
+        },
+        "size": {
+          "name": {
+            "en": "Size"
+          }
+        },
+        "spatial_orientation": {
+          "name": {
+            "en": "Position and angles"
+          }
+        },
+        "temporal_status": {
+          "name": {
+            "en": "Past, present and future"
+          }
+        }
+      },
+      "adverb": {
+        "adverb_other": {
+          "name": {
+            "en": "Other adverbs"
+          }
+        },
+        "approximation": {
+          "name": {
+            "en": "Roughly or exactly"
+          }
+        },
+        "attitude": {
+          "name": {
+            "en": "Expressing an attitude"
+          }
+        },
+        "completeness": {
+          "name": {
+            "en": "Partly or completely"
+          }
+        },
+        "connective": {
+          "name": {
+            "en": "Linking ideas"
+          }
+        },
+        "definite_frequency": {
+          "name": {
+            "en": "Counts and intervals"
+          }
+        },
+        "direction": {
+          "name": {
+            "en": "Which way"
+          }
+        },
+        "duration": {
+          "name": {
+            "en": "For how long"
+          }
+        },
+        "epistemic": {
+          "name": {
+            "en": "How sure you are"
+          }
+        },
+        "focus": {
+          "name": {
+            "en": "Adding emphasis"
+          }
+        },
+        "indefinite_frequency": {
+          "name": {
+            "en": "How often"
+          }
+        },
+        "intensity": {
+          "name": {
+            "en": "How strongly"
+          }
+        },
+        "location": {
+          "name": {
+            "en": "Where things are"
+          }
+        },
+        "relative_time": {
+          "name": {
+            "en": "Before, now and later"
+          }
+        },
+        "specific_time": {
+          "name": {
+            "en": "Specific times and days"
+          }
+        },
+        "style": {
+          "name": {
+            "en": "How things are done"
+          }
+        },
+        "viewpoint": {
+          "name": {
+            "en": "Points of view"
+          }
+        }
+      },
+      "conjunction": {
+        "conjunction_other": {
+          "name": {
+            "en": "Connecting words"
+          }
+        }
+      },
+      "determiner": {
+        "determiner_other": {
+          "name": {
+            "en": "Determiners (this, some, any)"
+          }
+        }
+      },
+      "interjection": {
+        "interjection_other": {
+          "name": {
+            "en": "Everyday expressions and reactions"
+          }
+        }
+      },
+      "noun": {
+        "abstract_condition": {
+          "name": {
+            "en": "States and situations"
+          }
+        },
+        "activity": {
+          "name": {
+            "en": "Activities and hobbies"
+          }
+        },
+        "animal": {
+          "name": {
+            "en": "Animals"
+          }
+        },
+        "animal_grouping_term": {
+          "name": {
+            "en": "Groups of animals"
+          }
+        },
+        "appliance": {
+          "name": {
+            "en": "Household appliances"
+          }
+        },
+        "artwork_artifact": {
+          "name": {
+            "en": "Art, crafts and musical instruments"
+          }
+        },
+        "beverage": {
+          "name": {
+            "en": "Drinks"
+          }
+        },
+        "body_part": {
+          "name": {
+            "en": "Parts of the body"
+          }
+        },
+        "building_part": {
+          "name": {
+            "en": "Rooms and parts of buildings"
+          }
+        },
+        "building_structure": {
+          "name": {
+            "en": "Buildings and structures"
+          }
+        },
+        "celestial_object": {
+          "name": {
+            "en": "Stars, planets and space"
+          }
+        },
+        "chemical_compound": {
+          "name": {
+            "en": "Elements and compounds"
+          }
+        },
+        "city": {
+          "name": {
+            "en": "City names"
+          }
+        },
+        "clothing_accessory": {
+          "name": {
+            "en": "Clothes and accessories"
+          }
+        },
+        "collection_things": {
+          "name": {
+            "en": "Sets and collections"
+          }
+        },
+        "communication_information": {
+          "name": {
+            "en": "Words and messages"
+          }
+        },
+        "concept_idea": {
+          "name": {
+            "en": "General ideas and concepts"
+          }
+        },
+        "creative_work": {
+          "name": {
+            "en": "Literature, music and film"
+          }
+        },
+        "disease_condition": {
+          "name": {
+            "en": "Illnesses and injuries"
+          }
+        },
+        "electronic_device": {
+          "name": {
+            "en": "Electronic devices"
+          }
+        },
+        "emotion_feeling": {
+          "name": {
+            "en": "Feelings (nouns)"
+          }
+        },
+        "family_relation": {
+          "name": {
+            "en": "Family members"
+          }
+        },
+        "financial_ledger_entry": {
+          "name": {
+            "en": "Banking and finances"
+          }
+        },
+        "food": {
+          "name": {
+            "en": "Food"
+          }
+        },
+        "furniture": {
+          "name": {
+            "en": "Furniture"
+          }
+        },
+        "geographic_place": {
+          "name": {
+            "en": "Towns, districts and areas"
+          }
+        },
+        "group_people": {
+          "name": {
+            "en": "Groups of people"
+          }
+        },
+        "honorific": {
+          "name": {
+            "en": "Titles and forms of address"
+          }
+        },
+        "human": {
+          "name": {
+            "en": "People"
+          }
+        },
+        "kitchenware": {
+          "name": {
+            "en": "Pots, dishes and utensils"
+          }
+        },
+        "knowledge_domain": {
+          "name": {
+            "en": "Subjects and fields of study"
+          }
+        },
+        "language_name": {
+          "name": {
+            "en": "Languages"
+          }
+        },
+        "legal_concept": {
+          "name": {
+            "en": "Legal terms and principles"
+          }
+        },
+        "legal_document": {
+          "name": {
+            "en": "Legal documents and court orders"
+          }
+        },
+        "linguistic_concept": {
+          "name": {
+            "en": "Language and grammar terms"
+          }
+        },
+        "machine_part": {
+          "name": {
+            "en": "Parts of machines and vehicles"
+          }
+        },
+        "material_substance": {
+          "name": {
+            "en": "Materials and substances"
+          }
+        },
+        "mathematical_concept": {
+          "name": {
+            "en": "Math terms"
+          }
+        },
+        "means_of_payment": {
+          "name": {
+            "en": "Money and ways to pay"
+          }
+        },
+        "medication_remedy": {
+          "name": {
+            "en": "Medicines and treatments"
+          }
+        },
+        "mental_construct": {
+          "name": {
+            "en": "Thoughts and beliefs"
+          }
+        },
+        "microscopic_entity": {
+          "name": {
+            "en": "Microbes and tiny particles"
+          }
+        },
+        "mythical_creature": {
+          "name": {
+            "en": "Mythical creatures"
+          }
+        },
+        "named_geographic_feature": {
+          "name": {
+            "en": "Names of natural landmarks"
+          }
+        },
+        "nationality": {
+          "name": {
+            "en": "Nationalities"
+          }
+        },
+        "natural_feature": {
+          "name": {
+            "en": "Land, water and sky"
+          }
+        },
+        "natural_object": {
+          "name": {
+            "en": "Objects found in nature"
+          }
+        },
+        "occupation": {
+          "name": {
+            "en": "Jobs and professions"
+          }
+        },
+        "organization_name": {
+          "name": {
+            "en": "Companies and organizations"
+          }
+        },
+        "participant_role": {
+          "name": {
+            "en": "Roles in teams and events"
+          }
+        },
+        "path_infrastructure": {
+          "name": {
+            "en": "Roads, paths and bridges"
+          }
+        },
+        "performance_technique": {
+          "name": {
+            "en": "Moves and techniques"
+          }
+        },
+        "physical_phenomenon": {
+          "name": {
+            "en": "Light, sound and forces of nature"
+          }
+        },
+        "place_name": {
+          "name": {
+            "en": "Places and venues"
+          }
+        },
+        "plant": {
+          "name": {
+            "en": "Plants"
+          }
+        },
+        "plant_part": {
+          "name": {
+            "en": "Parts of plants"
+          }
+        },
+        "process_event": {
+          "name": {
+            "en": "Events and processes"
+          }
+        },
+        "quality_attribute": {
+          "name": {
+            "en": "Qualities and traits"
+          }
+        },
+        "quantitative_concept": {
+          "name": {
+            "en": "Amounts and proportions"
+          }
+        },
+        "region": {
+          "name": {
+            "en": "Countries and regions"
+          }
+        },
+        "rule_defined_event": {
+          "name": {
+            "en": "Games and competitions"
+          }
+        },
+        "shape": {
+          "name": {
+            "en": "Shapes"
+          }
+        },
+        "small_movable_object": {
+          "name": {
+            "en": "Everyday objects"
+          }
+        },
+        "social_institution": {
+          "name": {
+            "en": "Government and society"
+          }
+        },
+        "spatial_division": {
+          "name": {
+            "en": "Directions and boundaries"
+          }
+        },
+        "spiritual_being": {
+          "name": {
+            "en": "Gods and spirits"
+          }
+        },
+        "sports_game_equipment": {
+          "name": {
+            "en": "Sports and game equipment"
+          }
+        },
+        "strategic_tactic": {
+          "name": {
+            "en": "Strategies and tactics"
+          }
+        },
+        "symbolic_element": {
+          "name": {
+            "en": "Signs and symbols"
+          }
+        },
+        "technology_digital": {
+          "name": {
+            "en": "Computers and the internet"
+          }
+        },
+        "temporal_name": {
+          "name": {
+            "en": "Days, months and holidays"
+          }
+        },
+        "time_period": {
+          "name": {
+            "en": "Periods of time"
+          }
+        },
+        "tool": {
+          "name": {
+            "en": "Tools and hardware"
+          }
+        },
+        "unit_of_measurement": {
+          "name": {
+            "en": "Units of measurement"
+          }
+        },
+        "vehicle": {
+          "name": {
+            "en": "Vehicles"
+          }
+        },
+        "weapon": {
+          "name": {
+            "en": "Weapons and armor"
+          }
+        }
+      },
+      "numeral": {
+        "cardinal": {
+          "name": {
+            "en": "Counting numbers"
+          }
+        },
+        "ordinal": {
+          "name": {
+            "en": "Order (first, second, third)"
+          }
+        }
+      },
+      "preposition": {
+        "preposition_other": {
+          "name": {
+            "en": "Prepositions"
+          }
+        }
+      },
+      "pronoun": {
+        "pronoun_other": {
+          "name": {
+            "en": "Pronouns and question words"
+          }
+        }
+      },
+      "verb": {
+        "aspectual": {
+          "name": {
+            "en": "Starting, continuing and stopping"
+          }
+        },
+        "bodily_function": {
+          "name": {
+            "en": "What the body does"
+          }
+        },
+        "change": {
+          "name": {
+            "en": "Changing and becoming"
+          }
+        },
+        "communication": {
+          "name": {
+            "en": "Speaking and communicating"
+          }
+        },
+        "creation_action": {
+          "name": {
+            "en": "Making and building"
+          }
+        },
+        "destruction_action": {
+          "name": {
+            "en": "Breaking and destroying"
+          }
+        },
+        "development": {
+          "name": {
+            "en": "Growing and improving"
+          }
+        },
+        "directional_movement": {
+          "name": {
+            "en": "Coming and going"
+          }
+        },
+        "emotional_state": {
+          "name": {
+            "en": "Feelings (verbs)"
+          }
+        },
+        "existence": {
+          "name": {
+            "en": "Being and living"
+          }
+        },
+        "manner_movement": {
+          "name": {
+            "en": "Ways of moving"
+          }
+        },
+        "mental_state": {
+          "name": {
+            "en": "Thinking and learning"
+          }
+        },
+        "natural_process": {
+          "name": {
+            "en": "Weather and changes in nature"
+          }
+        },
+        "perception": {
+          "name": {
+            "en": "Using the senses"
+          }
+        },
+        "physical_action": {
+          "name": {
+            "en": "Physical actions"
+          }
+        },
+        "possession": {
+          "name": {
+            "en": "Having, giving and taking"
+          }
+        },
+        "rule_defined_action": {
+          "name": {
+            "en": "Actions in games and sports"
+          }
+        },
+        "social_interaction": {
+          "name": {
+            "en": "Interacting with others"
+          }
+        },
+        "stative_relation": {
+          "name": {
+            "en": "How things relate to each other"
+          }
         }
       }
     },
@@ -874,7 +1641,7 @@
           "en": "Describing Appearance"
         },
         "cefr": "B1",
-        "freq_rank": 13318
+        "freq_rank": 13549
       },
       {
         "level": 105,
@@ -909,7 +1676,7 @@
         "cefr": "B1",
         "series": "describing-qualifying-words",
         "volume": 1,
-        "freq_rank": 8622
+        "freq_rank": 8647
       },
       {
         "level": 109,
@@ -1099,7 +1866,7 @@
           "en": "Wild Animals and Birds"
         },
         "cefr": "B1",
-        "freq_rank": 13994
+        "freq_rank": 13970
       },
       {
         "level": 127,
@@ -1172,7 +1939,7 @@
           "travel",
           "daily-life"
         ],
-        "freq_rank": 10101
+        "freq_rank": 10054
       },
       {
         "level": 135,
@@ -1917,7 +2684,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 7708
+        "freq_rank": 7453
       },
       {
         "level": 219,
@@ -1995,7 +2762,7 @@
         "cefr": "B1",
         "series": "abstract-concepts",
         "volume": 1,
-        "freq_rank": 1310
+        "freq_rank": 1351
       },
       {
         "level": 222,
@@ -2146,7 +2913,7 @@
           "school",
           "heritage"
         ],
-        "freq_rank": 11113
+        "freq_rank": 11143
       },
       {
         "level": 233,
@@ -2593,7 +3360,7 @@
         "themes": [
           "heritage"
         ],
-        "freq_rank": 8332
+        "freq_rank": 8457
       },
       {
         "level": 279,
@@ -2646,7 +3413,7 @@
           "zh-tw": "思想、權利與信念"
         },
         "cefr": "B2",
-        "freq_rank": 4137
+        "freq_rank": 4094
       },
       {
         "level": 281,
@@ -3068,7 +3835,7 @@
           "heritage",
           "school"
         ],
-        "freq_rank": 8258
+        "freq_rank": 7895
       },
       {
         "level": 318,
@@ -3277,7 +4044,7 @@
           "en": "Birds, Reptiles and Amphibians"
         },
         "cefr": "B2",
-        "freq_rank": 15514
+        "freq_rank": 15527
       },
       {
         "level": 333,
@@ -3285,7 +4052,7 @@
           "en": "Fish, Insects and Sea Creatures"
         },
         "cefr": "B2",
-        "freq_rank": 14623
+        "freq_rank": 15368
       },
       {
         "level": 334,
@@ -3293,7 +4060,7 @@
           "en": "Kinds of Animals"
         },
         "cefr": "B2",
-        "freq_rank": 11664
+        "freq_rank": 11888
       },
       {
         "level": 340,
@@ -3330,7 +4097,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 8178
+        "freq_rank": 8057
       },
       {
         "level": 350,
@@ -3538,7 +4305,7 @@
           "en": "Describing Appearance 2"
         },
         "cefr": "B2",
-        "freq_rank": 15316
+        "freq_rank": 15564
       },
       {
         "level": 384,
@@ -3894,7 +4661,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 9392
+        "freq_rank": 9610
       },
       {
         "level": 445,
@@ -3958,7 +4725,7 @@
         "content_flags": [
           "drugs"
         ],
-        "freq_rank": 14261
+        "freq_rank": 13792
       },
       {
         "level": 455,
@@ -4260,10 +5027,10 @@
   "word_files": [
     {
       "id": "levels_1_5",
-      "filename": "fd96303fe1f08e60bdaadfa684e8ea09.json",
+      "filename": "1b356b4b4348b5ea7db4748bad62e6a7.json",
       "display_name": "Levels 1-5",
       "type": "words",
-      "md5": "fd96303fe1f08e60bdaadfa684e8ea09",
+      "md5": "1b356b4b4348b5ea7db4748bad62e6a7",
       "levels": [
         1,
         2,
@@ -4304,10 +5071,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "65155482497fe8a5558292ad6d77dcb6.json",
+      "filename": "5711508e8d4ba95964722fcfbb175e0c.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "65155482497fe8a5558292ad6d77dcb6",
+      "md5": "5711508e8d4ba95964722fcfbb175e0c",
       "levels": [
         6,
         7,
@@ -4354,10 +5121,10 @@
     },
     {
       "id": "levels_11_15",
-      "filename": "4fbc08700575b38a9b8d745fb45ed6a3.json",
+      "filename": "54db2f300c88ef3db47b9075fac39f55.json",
       "display_name": "Levels 11-15",
       "type": "words",
-      "md5": "4fbc08700575b38a9b8d745fb45ed6a3",
+      "md5": "54db2f300c88ef3db47b9075fac39f55",
       "levels": [
         11,
         12,
@@ -4390,10 +5157,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "2f9f71a69c176dd864f097873c557f8d.json",
+      "filename": "07378bf7d3ef8bd549714f57fcf3ae92.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "2f9f71a69c176dd864f097873c557f8d",
+      "md5": "07378bf7d3ef8bd549714f57fcf3ae92",
       "levels": [
         16,
         17,
@@ -4402,7 +5169,7 @@
         20
       ],
       "required": true,
-      "word_count": 160,
+      "word_count": 161,
       "groups": [
         "Adverb Other",
         "Preposition Other",
@@ -4440,10 +5207,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "caf8a6be6193afd75d71c40279343ef7.json",
+      "filename": "30717399c72f8e59185fd1a88e7a64d9.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "caf8a6be6193afd75d71c40279343ef7",
+      "md5": "30717399c72f8e59185fd1a88e7a64d9",
       "levels": [
         21,
         22,
@@ -4484,10 +5251,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "6fb4b80749a246e840c1ca957774c0da.json",
+      "filename": "eb146cd8c1d0e36471a4620b4634c4b9.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "6fb4b80749a246e840c1ca957774c0da",
+      "md5": "eb146cd8c1d0e36471a4620b4634c4b9",
       "levels": [
         26,
         27,
@@ -4524,10 +5291,10 @@
     },
     {
       "id": "levels_100_124",
-      "filename": "0da40a0668884c117f0ef06b6382dc85.json",
+      "filename": "44e668463568eefce6e81391f3a2b751.json",
       "display_name": "Levels 100-124",
       "type": "words",
-      "md5": "0da40a0668884c117f0ef06b6382dc85",
+      "md5": "44e668463568eefce6e81391f3a2b751",
       "levels": [
         100,
         101,
@@ -4556,7 +5323,7 @@
         124
       ],
       "required": true,
-      "word_count": 588,
+      "word_count": 594,
       "groups": [
         "Adverb Other",
         "Interjection Other",
@@ -4601,6 +5368,7 @@
         "物品集合",
         "物理属性",
         "状态",
+        "生物类型",
         "用途",
         "电子设备",
         "破坏",
@@ -4630,10 +5398,10 @@
     },
     {
       "id": "levels_125_149",
-      "filename": "b93a8f9f14cf14816ffd6bf50d945ad7.json",
+      "filename": "60c8b22100a47e5ca258f886aa9fcd13.json",
       "display_name": "Levels 125-149",
       "type": "words",
-      "md5": "b93a8f9f14cf14816ffd6bf50d945ad7",
+      "md5": "60c8b22100a47e5ca258f886aa9fcd13",
       "levels": [
         125,
         126,
@@ -4662,7 +5430,7 @@
         149
       ],
       "required": true,
-      "word_count": 390,
+      "word_count": 398,
       "groups": [
         "Interjection Other",
         "交流",
@@ -4718,10 +5486,10 @@
     },
     {
       "id": "levels_150_174",
-      "filename": "35692aa6580117aa1af6be92b35cd005.json",
+      "filename": "0dab21cd94beaee37e9687c7ea9cee83.json",
       "display_name": "Levels 150-174",
       "type": "words",
-      "md5": "35692aa6580117aa1af6be92b35cd005",
+      "md5": "0dab21cd94beaee37e9687c7ea9cee83",
       "levels": [
         150,
         151,
@@ -4750,7 +5518,7 @@
         174
       ],
       "required": true,
-      "word_count": 424,
+      "word_count": 431,
       "groups": [
         "Preposition Other",
         "交流",
@@ -4792,10 +5560,10 @@
     },
     {
       "id": "levels_175_199",
-      "filename": "e94cf4c3c1aed32f33aa56482f639ecf.json",
+      "filename": "3876b05c8550bd107477f9b28d07c716.json",
       "display_name": "Levels 175-199",
       "type": "words",
-      "md5": "e94cf4c3c1aed32f33aa56482f639ecf",
+      "md5": "3876b05c8550bd107477f9b28d07c716",
       "levels": [
         175,
         176,
@@ -4824,12 +5592,13 @@
         199
       ],
       "required": true,
-      "word_count": 467,
+      "word_count": 473,
       "groups": [
         "交流",
         "交流/信息",
         "人类",
         "体育/游戏器材",
+        "创造",
         "厨具/餐具",
         "发展",
         "变化",
@@ -4870,10 +5639,10 @@
     },
     {
       "id": "levels_200_224",
-      "filename": "42f83a4ec982c8c8b467220160e8d0b4.json",
+      "filename": "631f0938273011a28042d8e0fd613279.json",
       "display_name": "Levels 200-224",
       "type": "words",
-      "md5": "42f83a4ec982c8c8b467220160e8d0b4",
+      "md5": "631f0938273011a28042d8e0fd613279",
       "levels": [
         200,
         201,
@@ -4902,7 +5671,7 @@
         224
       ],
       "required": true,
-      "word_count": 664,
+      "word_count": 680,
       "groups": [
         "交流",
         "交流/信息",
@@ -4983,10 +5752,10 @@
     },
     {
       "id": "levels_225_249",
-      "filename": "62fad802bdb173a8728af42d5cfd427e.json",
+      "filename": "16c3e8bf8e0e26c00cb15dcda28f53bd.json",
       "display_name": "Levels 225-249",
       "type": "words",
-      "md5": "62fad802bdb173a8728af42d5cfd427e",
+      "md5": "16c3e8bf8e0e26c00cb15dcda28f53bd",
       "levels": [
         225,
         226,
@@ -5015,7 +5784,7 @@
         249
       ],
       "required": true,
-      "word_count": 563,
+      "word_count": 573,
       "groups": [
         "Conjunction Other",
         "Preposition Other",
@@ -5061,10 +5830,10 @@
     },
     {
       "id": "levels_250_274",
-      "filename": "a34ac7c5d9f650ca91c405ef3b9bc53e.json",
+      "filename": "908f6766c226bd29adb503c06bb72c3b.json",
       "display_name": "Levels 250-274",
       "type": "words",
-      "md5": "a34ac7c5d9f650ca91c405ef3b9bc53e",
+      "md5": "908f6766c226bd29adb503c06bb72c3b",
       "levels": [
         250,
         251,
@@ -5093,10 +5862,11 @@
         274
       ],
       "required": true,
-      "word_count": 411,
+      "word_count": 419,
       "groups": [
         "Pronoun Other",
         "交流/信息",
+        "交通工具",
         "人类",
         "位置",
         "体育/游戏器材",
@@ -5117,6 +5887,7 @@
         "方向",
         "方向性移动",
         "概念/思想",
+        "法律文件",
         "活动",
         "物品集合",
         "物理现象",
@@ -5135,10 +5906,10 @@
     },
     {
       "id": "levels_275_299",
-      "filename": "baa133e6920762c9053ad82a21947987.json",
+      "filename": "0643009df4a0f713787c090fd8a64fa7.json",
       "display_name": "Levels 275-299",
       "type": "words",
-      "md5": "baa133e6920762c9053ad82a21947987",
+      "md5": "0643009df4a0f713787c090fd8a64fa7",
       "levels": [
         275,
         276,
@@ -5167,7 +5938,7 @@
         299
       ],
       "required": true,
-      "word_count": 704,
+      "word_count": 731,
       "groups": [
         "Pronoun Other",
         "个人品质",
@@ -5211,6 +5982,7 @@
         "状态",
         "状态关系",
         "用途",
+        "知识领域",
         "破坏",
         "社交互动",
         "社会机构",
@@ -5237,10 +6009,10 @@
     },
     {
       "id": "levels_300_324",
-      "filename": "1cbab75192aa6e470fa5a7ccd3a4f0bd.json",
+      "filename": "d1a491c74661e9e22399d2b54af02ac8.json",
       "display_name": "Levels 300-324",
       "type": "words",
-      "md5": "1cbab75192aa6e470fa5a7ccd3a4f0bd",
+      "md5": "d1a491c74661e9e22399d2b54af02ac8",
       "levels": [
         300,
         301,
@@ -5269,7 +6041,7 @@
         324
       ],
       "required": true,
-      "word_count": 984,
+      "word_count": 1008,
       "groups": [
         "Conjunction Other",
         "不定频",
@@ -5345,10 +6117,10 @@
     },
     {
       "id": "levels_325_349",
-      "filename": "85c4d13d386b7b50b215f72d835eccea.json",
+      "filename": "508cf0addac052163d566e55e8c10d48.json",
       "display_name": "Levels 325-349",
       "type": "words",
-      "md5": "85c4d13d386b7b50b215f72d835eccea",
+      "md5": "508cf0addac052163d566e55e8c10d48",
       "levels": [
         325,
         326,
@@ -5377,7 +6149,7 @@
         349
       ],
       "required": true,
-      "word_count": 352,
+      "word_count": 371,
       "groups": [
         "个人品质",
         "交流",
@@ -5397,6 +6169,7 @@
         "建筑",
         "微观实体",
         "心理构造",
+        "心理状态",
         "性质/属性",
         "情绪",
         "感知",
@@ -5406,6 +6179,7 @@
         "数学概念",
         "数量概念",
         "方向性移动",
+        "时间状态",
         "机器零件",
         "植物",
         "概念/思想",
@@ -5444,10 +6218,10 @@
     },
     {
       "id": "levels_350_374",
-      "filename": "088f62c715dc07b467eaad3518aafe76.json",
+      "filename": "a01e63fc945948e9b1f4f3120ce37863.json",
       "display_name": "Levels 350-374",
       "type": "words",
-      "md5": "088f62c715dc07b467eaad3518aafe76",
+      "md5": "a01e63fc945948e9b1f4f3120ce37863",
       "levels": [
         350,
         351,
@@ -5476,7 +6250,7 @@
         374
       ],
       "required": true,
-      "word_count": 366,
+      "word_count": 371,
       "groups": [
         "个人品质",
         "交流/信息",
@@ -5487,6 +6261,7 @@
         "地理地点",
         "大小",
         "尊称",
+        "小物件",
         "形状",
         "性质/属性",
         "情绪",
@@ -5521,10 +6296,10 @@
     },
     {
       "id": "levels_375_399",
-      "filename": "a6b3d4c2fe423fdb8a76f5b7242cdc1b.json",
+      "filename": "b8941dc0ac766f6b7fecd7d439a767f1.json",
       "display_name": "Levels 375-399",
       "type": "words",
-      "md5": "a6b3d4c2fe423fdb8a76f5b7242cdc1b",
+      "md5": "b8941dc0ac766f6b7fecd7d439a767f1",
       "levels": [
         375,
         376,
@@ -5553,7 +6328,7 @@
         399
       ],
       "required": true,
-      "word_count": 316,
+      "word_count": 337,
       "groups": [
         "交流/信息",
         "交通工具",
@@ -5617,10 +6392,10 @@
     },
     {
       "id": "levels_400_424",
-      "filename": "34cb39523d90dcdac227d7ade84a3517.json",
+      "filename": "9ebc9e39f3187bee3855f81f36f13b09.json",
       "display_name": "Levels 400-424",
       "type": "words",
-      "md5": "34cb39523d90dcdac227d7ade84a3517",
+      "md5": "9ebc9e39f3187bee3855f81f36f13b09",
       "levels": [
         400,
         401,
@@ -5649,7 +6424,7 @@
         424
       ],
       "required": true,
-      "word_count": 485,
+      "word_count": 495,
       "groups": [
         "不定量",
         "交流",
@@ -5711,15 +6486,16 @@
         "过程/事件",
         "道路/基础设施",
         "重要性",
-        "食物"
+        "食物",
+        "饮料"
       ]
     },
     {
       "id": "levels_425_449",
-      "filename": "e9881f0fe62b960771b3e11c21c4d7a1.json",
+      "filename": "ddb26857e57620a6bf4b0e4d646a9c29.json",
       "display_name": "Levels 425-449",
       "type": "words",
-      "md5": "e9881f0fe62b960771b3e11c21c4d7a1",
+      "md5": "ddb26857e57620a6bf4b0e4d646a9c29",
       "levels": [
         425,
         426,
@@ -5748,7 +6524,7 @@
         449
       ],
       "required": true,
-      "word_count": 508,
+      "word_count": 512,
       "groups": [
         "不定量",
         "交流",
@@ -5757,6 +6533,7 @@
         "人类",
         "人群",
         "体态动词",
+        "体育/游戏器材",
         "作品/体裁",
         "创造",
         "变化",
@@ -5817,10 +6594,10 @@
     },
     {
       "id": "levels_450_474",
-      "filename": "357fbac5d208674160552748431f764f.json",
+      "filename": "5faaae5fa41f1e80516221e2972cf018.json",
       "display_name": "Levels 450-474",
       "type": "words",
-      "md5": "357fbac5d208674160552748431f764f",
+      "md5": "5faaae5fa41f1e80516221e2972cf018",
       "levels": [
         450,
         451,
@@ -5849,7 +6626,7 @@
         474
       ],
       "required": true,
-      "word_count": 350,
+      "word_count": 359,
       "groups": [
         "交流",
         "交流/信息",
@@ -5896,10 +6673,10 @@
     },
     {
       "id": "levels_475_499",
-      "filename": "bb39f230ef33fa8c0ede26b3f710122d.json",
+      "filename": "facb3132d7630c832feee29c48451673.json",
       "display_name": "Levels 475-499",
       "type": "words",
-      "md5": "bb39f230ef33fa8c0ede26b3f710122d",
+      "md5": "facb3132d7630c832feee29c48451673",
       "levels": [
         475,
         476,
@@ -5928,7 +6705,7 @@
         499
       ],
       "required": true,
-      "word_count": 316,
+      "word_count": 326,
       "groups": [
         "Pronoun Other",
         "交流",

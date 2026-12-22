@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "language": "portuguese",
+  "default_variant": "pt",
+  "variants": [
+    {
+      "id": "pt",
+      "directory": "portuguese",
+      "language_code": "pt-PT",
+      "speech_locale": "pt-PT",
+      "display_name": "Portugal",
+      "native_name": "Português de Portugal",
+      "description": "Vocabulary and pronunciation as used in Portugal.",
+      "flag": "🇵🇹",
+      "default_regions": [
+        "PT"
+      ],
+      "source_languages": [
+        "en"
+      ]
+    },
+    {
+      "id": "pt-br",
+      "directory": "portuguese_br",
+      "language_code": "pt-br",
+      "speech_locale": "pt-BR",
+      "display_name": "Brazil",
+      "native_name": "Português do Brasil",
+      "description": "Vocabulary and pronunciation as used in Brazil.",
+      "flag": "🇧🇷",
+      "default_regions": [
+        "BR"
+      ],
+      "source_languages": [
+        "en"
+      ]
+    }
+  ]
+}

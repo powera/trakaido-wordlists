@@ -2,7 +2,7 @@
   "version": 1,
   "language": "spanish",
   "language_code": "es",
-  "generated_at": "2026-12-20T20:59:24Z",
+  "generated_at": "2026-12-22T16:42:42Z",
   "config": {
     "audio_prefix": "/staging",
     "available_voices": [
@@ -1232,10 +1232,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "91a731b3d25e51b2fcd5cdc0978dc4c5.json",
+      "filename": "00682adafa19d2c3df58607be613fa7b.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "91a731b3d25e51b2fcd5cdc0978dc4c5",
+      "md5": "00682adafa19d2c3df58607be613fa7b",
       "levels": [
         6,
         7,
@@ -1318,10 +1318,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "d01d78b4970f17ee163b66b3dfb25c0d.json",
+      "filename": "06887c399b4030c29cd8158c8e06f522.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "d01d78b4970f17ee163b66b3dfb25c0d",
+      "md5": "06887c399b4030c29cd8158c8e06f522",
       "levels": [
         16,
         17,
@@ -1368,10 +1368,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "272c671a85ff905537243e215379755d.json",
+      "filename": "b704632c14358d821ed2aa50006b21b4.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "272c671a85ff905537243e215379755d",
+      "md5": "b704632c14358d821ed2aa50006b21b4",
       "levels": [
         21,
         22,
@@ -1412,10 +1412,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "83826efe55a5c07b85a58f85e28d28b5.json",
+      "filename": "2cd8dcb9a95cb08bcf07df7034b31daf.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "83826efe55a5c07b85a58f85e28d28b5",
+      "md5": "2cd8dcb9a95cb08bcf07df7034b31daf",
       "levels": [
         26,
         27,

@@ -483,6 +483,7 @@
   {"guid": "V01_733", "base_target": "uždėti ant viršaus", "base_english": "top (cover the top)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "physical_action", "group": "Physical Action", "level": 475, "word_type": "verb", "tags": ["physical_action", "level_475"]},
   {"guid": "V01_734", "base_target": "nutildyti", "base_english": "silence (make quiet)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "physical_action", "group": "Physical Action", "level": 475, "word_type": "verb", "tags": ["physical_action", "level_475"]},
   {"guid": "V01_735", "base_target": "apsaugoti", "base_english": "shield (protect)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "physical_action", "group": "Physical Action", "level": 475, "word_type": "verb", "tags": ["physical_action", "level_475"]},
+  {"guid": "V01_736", "base_target": "priversti patirti", "base_english": "subject (expose)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "physical_action", "group": "Physical Action", "level": 475, "word_type": "verb", "tags": ["physical_action", "level_475"]},
   {
     "guid": "V02_031",
     "base_target": "įvesti",
@@ -962,6 +963,7 @@
   {"guid": "V06_155", "base_target": "atsisakyti duoti", "base_english": "deny (refuse)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "possession", "group": "Possession", "level": 475, "word_type": "verb", "tags": ["possession", "level_475"]},
   {"guid": "V06_159", "base_target": "mainyti", "base_english": "exchange (swap money)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "possession", "group": "Possession", "level": 475, "word_type": "verb", "tags": ["possession", "level_475"]},
   {"guid": "V06_160", "base_target": "mainyti", "base_english": "trade (swap)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "possession", "group": "Possession", "level": 475, "word_type": "verb", "tags": ["possession", "level_475"]},
+  {"guid": "V06_161", "base_target": "aprūpinti prekėmis", "base_english": "stock (supply)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "possession", "group": "Possession", "level": 475, "word_type": "verb", "tags": ["possession", "level_475"]},
   {
     "guid": "V07_019",
     "base_target": "pasisekti",
@@ -1449,6 +1451,7 @@
     }
   },
   {"guid": "V12_166", "base_target": "vežti", "base_english": "transport (carry)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "directional_movement", "group": "Directional Movement", "level": 475, "word_type": "verb", "tags": ["directional_movement", "level_475"]},
+  {"guid": "V12_167", "base_target": "padėti", "base_english": "position (place)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "directional_movement", "group": "Directional Movement", "level": 475, "word_type": "verb", "tags": ["directional_movement", "level_475"]},
   {"guid": "V12_168", "base_target": "rasti kelią", "base_english": "navigate (find the way)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "directional_movement", "group": "Directional Movement", "level": 475, "word_type": "verb", "tags": ["directional_movement", "level_475"]},
   {"guid": "V12_169", "base_target": "nukreipti", "base_english": "redirect (send elsewhere)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "directional_movement", "group": "Directional Movement", "level": 475, "word_type": "verb", "tags": ["directional_movement", "level_475"]},
   {
@@ -4353,12 +4356,15 @@
       "infinitive": {"level": 480, "target": "perduoti", "source": "communicate"}
     }
   },
+  {"guid": "V09_325", "base_target": "murmėti", "base_english": "mutter (mumble)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
+  {"guid": "V09_326", "base_target": "piktai pasakyti", "base_english": "snarl (speak angrily)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_327", "base_target": "paskelbti", "base_english": "proclaim (announce)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_328", "base_target": "nukrypti nuo temos", "base_english": "digress (go off topic)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_329", "base_target": "juokauti", "base_english": "jest (joke)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_341", "base_target": "apklausti", "base_english": "interview (ask questions)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_342", "base_target": "išsakyti", "base_english": "voice (express)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V09_343", "base_target": "nuraminti", "base_english": "reassure (comfort)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
+  {"guid": "V09_344", "base_target": "mokyti", "base_english": "instruct (teach)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 480, "word_type": "verb", "tags": ["communication", "level_480"]},
   {"guid": "V20_019", "base_target": "varžytis su", "base_english": "oppose (contest)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "social_interaction", "group": "Social Interaction", "level": 480, "word_type": "verb", "tags": ["social_interaction", "level_480"]},
   {"guid": "V20_175", "base_target": "ploti", "base_english": "applaud (clap)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "social_interaction", "group": "Social Interaction", "level": 480, "word_type": "verb", "tags": ["social_interaction", "level_480"]},
   {"guid": "V01_699", "base_target": "suklastoti", "base_english": "falsify (fake)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "physical_action", "group": "Physical Action", "level": 481, "word_type": "verb", "tags": ["physical_action", "level_481"]},
@@ -4492,6 +4498,7 @@
       "infinitive": {"level": 481, "target": "priskirti", "source": "attribute"}
     }
   },
+  {"guid": "V04_206", "base_target": "sukelti", "base_english": "evoke (bring to mind)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "mental_state", "group": "Mental State", "level": 481, "word_type": "verb", "tags": ["mental_state", "level_481"]},
   {"guid": "V04_207", "base_target": "stereotipuoti", "base_english": "stereotype (pigeonhole)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "mental_state", "group": "Mental State", "level": 481, "word_type": "verb", "tags": ["mental_state", "level_481"]},
   {
     "guid": "V05_029",
@@ -5579,6 +5586,7 @@
       "infinitive": {"level": 481, "target": "diskutuoti", "source": "debate"}
     }
   },
+  {"guid": "V09_319", "base_target": "leisti suprasti", "base_english": "insinuate", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 481, "word_type": "verb", "tags": ["communication", "level_481"]},
   {"guid": "V09_330", "base_target": "pasmerkti", "base_english": "denounce (condemn)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 481, "word_type": "verb", "tags": ["communication", "level_481"]},
   {"guid": "V09_331", "base_target": "klaidinti", "base_english": "mislead (deceive)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 481, "word_type": "verb", "tags": ["communication", "level_481"]},
   {"guid": "V09_332", "base_target": "apsimesti", "base_english": "feign (pretend)", "cognate": false, "corpus": "Verbs 400-499", "group_id": "communication", "group": "Communication", "level": 481, "word_type": "verb", "tags": ["communication", "level_481"]},

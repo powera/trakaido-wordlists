@@ -2,7 +2,155 @@
   "language": "de",
   "sentences": [
     {
-      "sentence_id": "S_00001",
+      "sentence_id": "S_00120",
+      "translations": {
+        "en": "His name is Rudis.",
+        "de": "Sein Name ist Rudis."
+      },
+      "linked_words": [
+        {
+          "guid": "N50_010",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V11_029",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_00121",
+      "translations": {
+        "en": "It is brown and soft.",
+        "de": "Es ist braun und weich."
+      },
+      "linked_words": [
+        {
+          "guid": "V11_029",
+          "grammatical_form": null
+        },
+        {
+          "guid": "A02_007",
+          "grammatical_form": null
+        },
+        {
+          "guid": "C99_001",
+          "grammatical_form": "conjunction/base"
+        },
+        {
+          "guid": "A18_063",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 6
+    },
+    {
+      "sentence_id": "S_00122",
+      "translations": {
+        "en": "Rudis loves the whole family very much.",
+        "de": "Rudis liebt die ganze Familie sehr."
+      },
+      "linked_words": [
+        {
+          "guid": "V05_002",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N35_031",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "D01_036",
+          "grammatical_form": "adverb/de_base"
+        }
+      ],
+      "minimum_level": 9
+    },
+    {
+      "sentence_id": "S_00123",
+      "translations": {
+        "en": "Every day my father and I go out to stroll with him.",
+        "de": "Jeden Tag gehen mein Vater und ich mit ihm spazieren."
+      },
+      "linked_words": [
+        {
+          "guid": "T99_017",
+          "grammatical_form": null
+        },
+        {
+          "guid": "N25_002",
+          "grammatical_form": null
+        },
+        {
+          "guid": "V12_004",
+          "grammatical_form": null
+        },
+        {
+          "guid": "N35_033",
+          "grammatical_form": null
+        },
+        {
+          "guid": "C99_001",
+          "grammatical_form": "conjunction/base"
+        },
+        {
+          "guid": "R99_004",
+          "grammatical_form": "preposition/base"
+        },
+        {
+          "guid": "V12_001",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 23
+    },
+    {
+      "sentence_id": "S_00124",
+      "translations": {
+        "en": "Rudis gets very happy when we go to the park.",
+        "de": "Rudis freut sich sehr, wenn wir in den Park gehen."
+      },
+      "linked_words": [
+        {
+          "guid": "D01_036",
+          "grammatical_form": "adverb/de_base"
+        },
+        {
+          "guid": "C99_014",
+          "grammatical_form": "conjunction/base"
+        },
+        {
+          "guid": "N30_085",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "V12_004",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 24
+    },
+    {
+      "sentence_id": "S_00151",
+      "translations": {
+        "en": "Jonas likes climbing ladders.",
+        "de": "Jonas klettert gern auf Leitern."
+      },
+      "linked_words": [
+        {
+          "guid": "V12_024",
+          "grammatical_form": null
+        },
+        {
+          "guid": "N12_051",
+          "grammatical_form": "noun/de_accusative_plural"
+        }
+      ],
+      "minimum_level": 120
+    },
+    {
+      "sentence_id": "S_00341",
       "translations": {
         "en": "They walk to the house.",
         "de": "Sie gehen zum Haus."
@@ -17,11 +165,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_001",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00002",
+      "sentence_id": "S_00342",
       "translations": {
         "en": "She has a small house.",
         "de": "Sie hat ein kleines Haus."
@@ -40,11 +187,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N07_001",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00003",
+      "sentence_id": "S_00343",
       "translations": {
         "en": "We open the house door.",
         "de": "Wir öffnen die Tür des Hauses."
@@ -63,11 +209,10 @@
           "grammatical_form": "noun/de_genitive_singular"
         }
       ],
-      "source": "buivolas_guided_N07_001",
-      "minimum_level": 3
+      "minimum_level": 10
     },
     {
-      "sentence_id": "S_00004",
+      "sentence_id": "S_00344",
       "translations": {
         "en": "He bought a new house.",
         "de": "Er hat ein neues Haus gekauft."
@@ -86,11 +231,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N07_001",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00005",
+      "sentence_id": "S_00345",
       "translations": {
         "en": "My son goes to school.",
         "de": "Mein Sohn geht zur Schule."
@@ -109,11 +253,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_002",
-      "minimum_level": 10
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00006",
+      "sentence_id": "S_00346",
       "translations": {
         "en": "She walks to school every day.",
         "de": "Sie geht jeden Tag zur Schule."
@@ -132,34 +275,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_002",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00009",
-      "translations": {
-        "en": "My friend works at the hospital.",
-        "de": "Mein Freund arbeitet im Krankenhaus."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V01_007",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N07_003",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N07_003",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00010",
+      "sentence_id": "S_00348",
       "translations": {
         "en": "She went to the hospital yesterday.",
         "de": "Sie ging gestern ins Krankenhaus."
@@ -178,34 +297,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_003",
-      "minimum_level": 4
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00013",
-      "translations": {
-        "en": "I buy bread at the store.",
-        "de": "Ich kaufe Brot im Geschäft."
-      },
-      "linked_words": [
-        {
-          "guid": "V06_004",
-          "grammatical_form": "verb/de_1s_present"
-        },
-        {
-          "guid": "N06_001",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "N07_005",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N07_005",
-      "minimum_level": 1
-    },
-    {
-      "sentence_id": "S_00014",
+      "sentence_id": "S_00351",
       "translations": {
         "en": "She found a toy in the store.",
         "de": "Sie fand ein Spielzeug im Geschäft."
@@ -224,11 +319,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_005",
-      "minimum_level": 3
+      "minimum_level": 8
     },
     {
-      "sentence_id": "S_00015",
+      "sentence_id": "S_00352",
       "translations": {
         "en": "We close the store at night.",
         "de": "Wir schließen das Geschäft nachts."
@@ -247,11 +341,10 @@
           "grammatical_form": "adverb/de_base"
         }
       ],
-      "source": "buivolas_guided_N07_005",
-      "minimum_level": 3
+      "minimum_level": 10
     },
     {
-      "sentence_id": "S_00016",
+      "sentence_id": "S_00353",
       "translations": {
         "en": "They walked to the store yesterday.",
         "de": "Sie gingen gestern zum Geschäft."
@@ -270,11 +363,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_005",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00017",
+      "sentence_id": "S_00354",
       "translations": {
         "en": "We eat at the restaurant today.",
         "de": "Wir essen heute im Restaurant."
@@ -293,34 +385,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_006",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00020",
-      "translations": {
-        "en": "My friend works at a restaurant.",
-        "de": "Mein Freund arbeitet in einem Restaurant."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": null
-        },
-        {
-          "guid": "V01_007",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N07_006",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N07_006",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00025",
+      "sentence_id": "S_00360",
       "translations": {
         "en": "I am walking to the bank today.",
         "de": "Ich gehe heute zur Bank."
@@ -339,34 +407,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_008",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00028",
-      "translations": {
-        "en": "My friend works at the bank.",
-        "de": "Mein Freund arbeitet bei der Bank."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V01_007",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N07_008",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N07_008",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00029",
+      "sentence_id": "S_00363",
       "translations": {
         "en": "She walks to the library today.",
         "de": "Sie geht heute in die Bibliothek."
@@ -381,11 +425,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_009",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00032",
+      "sentence_id": "S_00366",
       "translations": {
         "en": "They brought books to the library.",
         "de": "Sie brachten Bücher in die Bibliothek."
@@ -404,11 +447,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_009",
-      "minimum_level": 17
+      "minimum_level": 2
     },
     {
-      "sentence_id": "S_00033",
+      "sentence_id": "S_00367",
       "translations": {
         "en": "We are visiting the museum today.",
         "de": "Wir besuchen heute das Museum."
@@ -419,11 +461,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_010",
       "minimum_level": 1
     },
     {
-      "sentence_id": "S_00034",
+      "sentence_id": "S_00368",
       "translations": {
         "en": "She walks to the museum.",
         "de": "Sie geht zum Museum."
@@ -438,11 +479,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_010",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00035",
+      "sentence_id": "S_00369",
       "translations": {
         "en": "They saw paintings at the museum.",
         "de": "Sie sahen Malereien im Museum."
@@ -461,34 +501,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_010",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00036",
-      "translations": {
-        "en": "My friend works at the museum.",
-        "de": "Mein Freund arbeitet im Museum."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V01_007",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N07_010",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N07_010",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00037",
+      "sentence_id": "S_00370",
       "translations": {
         "en": "The fire station is near the school.",
         "de": "Die Feuerwache ist nahe der Schule."
@@ -507,34 +523,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_011",
-      "minimum_level": 1
+      "minimum_level": 18
     },
     {
-      "sentence_id": "S_00038",
-      "translations": {
-        "en": "My friend works at the fire station.",
-        "de": "Mein Freund arbeitet in der Feuerwache."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V01_007",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N07_011",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N07_011",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00039",
+      "sentence_id": "S_00371",
       "translations": {
         "en": "They drove past the fire station.",
         "de": "Sie fuhren an der Feuerwache vorbei."
@@ -549,11 +541,54 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N07_011",
-      "minimum_level": 13
+      "minimum_level": 24
     },
     {
-      "sentence_id": "S_00041",
+      "sentence_id": "S_00373",
+      "translations": {
+        "en": "They see the dress in the store.",
+        "de": "Sie sehen das Kleid im Geschäft."
+      },
+      "linked_words": [
+        {
+          "guid": "V10_001",
+          "grammatical_form": "verb/de_3p_present"
+        },
+        {
+          "guid": "N09_003",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "N07_005",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 1
+    },
+    {
+      "sentence_id": "S_00756",
+      "translations": {
+        "en": "I buy bread at the store.",
+        "de": "Ich kaufe Brot im Geschäft."
+      },
+      "linked_words": [
+        {
+          "guid": "V06_004",
+          "grammatical_form": "verb/de_1s_present"
+        },
+        {
+          "guid": "N06_001",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "N07_005",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 1
+    },
+    {
+      "sentence_id": "S_00757",
       "translations": {
         "en": "She buys fresh bread every morning.",
         "de": "Sie kauft jeden Morgen frisches Brot."
@@ -576,11 +611,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_001",
-      "minimum_level": 13
+      "minimum_level": 22
     },
     {
-      "sentence_id": "S_00042",
+      "sentence_id": "S_00758",
       "translations": {
         "en": "We ate warm bread with butter.",
         "de": "Wir aßen warmes Brot mit Butter."
@@ -603,11 +637,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_001",
-      "minimum_level": 6
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00044",
+      "sentence_id": "S_00760",
       "translations": {
         "en": "He gave me a piece of bread.",
         "de": "Er gab mir ein Stück Brot."
@@ -626,11 +659,10 @@
           "grammatical_form": "noun/de_genitive_singular"
         }
       ],
-      "source": "buivolas_guided_N06_001",
-      "minimum_level": 6
+      "minimum_level": 10
     },
     {
-      "sentence_id": "S_00045",
+      "sentence_id": "S_00761",
       "translations": {
         "en": "She buys meat at the market.",
         "de": "Sie kauft Fleisch auf dem Markt."
@@ -649,11 +681,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_007",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00046",
+      "sentence_id": "S_00762",
       "translations": {
         "en": "They eat meat for dinner.",
         "de": "Sie essen Fleisch zum Abendessen."
@@ -672,34 +703,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_007",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00047",
-      "translations": {
-        "en": "My friend does not like meat.",
-        "de": "Mein Freund mag kein Fleisch."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": null
-        },
-        {
-          "guid": "V05_001",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N06_007",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N06_007",
       "minimum_level": 5
     },
     {
-      "sentence_id": "S_00049",
+      "sentence_id": "S_00764",
       "translations": {
         "en": "She adds sugar to her tea.",
         "de": "Sie fügt ihrem Tee Zucker hinzu."
@@ -718,11 +725,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_012",
-      "minimum_level": 8
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00050",
+      "sentence_id": "S_00765",
       "translations": {
         "en": "We bought sugar at the store.",
         "de": "Wir haben Zucker im Geschäft gekauft."
@@ -741,11 +747,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_012",
       "minimum_level": 1
     },
     {
-      "sentence_id": "S_00052",
+      "sentence_id": "S_00767",
       "translations": {
         "en": "They want sugar in their coffee.",
         "de": "Sie wollen Zucker in ihrem Kaffee."
@@ -764,11 +769,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_012",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00053",
+      "sentence_id": "S_00768",
       "translations": {
         "en": "She puts salt on the meat.",
         "de": "Sie legt Salz auf das Fleisch."
@@ -787,11 +791,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_013",
       "minimum_level": 1
     },
     {
-      "sentence_id": "S_00054",
+      "sentence_id": "S_00769",
       "translations": {
         "en": "I need salt for the soup.",
         "de": "Ich brauche Salz für die Suppe."
@@ -810,11 +813,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_013",
       "minimum_level": 1
     },
     {
-      "sentence_id": "S_00055",
+      "sentence_id": "S_00770",
       "translations": {
         "en": "They bought salt at the store.",
         "de": "Sie kauften Salz im Geschäft."
@@ -833,11 +835,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_013",
       "minimum_level": 1
     },
     {
-      "sentence_id": "S_00058",
+      "sentence_id": "S_00772",
       "translations": {
         "en": "They buy potatoes at the market.",
         "de": "Sie kaufen Kartoffeln auf dem Markt."
@@ -856,11 +857,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_014",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00061",
+      "sentence_id": "S_00774",
       "translations": {
         "en": "She eats an apple every day.",
         "de": "Sie isst jeden Tag einen Apfel."
@@ -883,11 +883,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_015",
-      "minimum_level": 13
+      "minimum_level": 6
     },
     {
-      "sentence_id": "S_00062",
+      "sentence_id": "S_00775",
       "translations": {
         "en": "He bought three apples yesterday.",
         "de": "Er kaufte gestern drei Äpfel."
@@ -910,34 +909,10 @@
           "grammatical_form": "noun/de_accusative_plural"
         }
       ],
-      "source": "buivolas_guided_N06_015",
-      "minimum_level": 4
+      "minimum_level": 6
     },
     {
-      "sentence_id": "S_00063",
-      "translations": {
-        "en": "My friend gave me an apple.",
-        "de": "Mein Freund hat mir einen Apfel gegeben."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "N06_015",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "V06_005",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N06_015",
-      "minimum_level": 5
-    },
-    {
-      "sentence_id": "S_00065",
+      "sentence_id": "S_00776",
       "translations": {
         "en": "I eat a banana every morning.",
         "de": "Ich esse jeden Morgen eine Banane."
@@ -956,11 +931,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_016",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00068",
+      "sentence_id": "S_00778",
       "translations": {
         "en": "We bought bananas at the market.",
         "de": "Wir haben Bananen auf dem Markt gekauft."
@@ -979,11 +953,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_016",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00069",
+      "sentence_id": "S_00779",
       "translations": {
         "en": "She eats a fresh tomato.",
         "de": "Sie isst eine frische Tomate."
@@ -1002,11 +975,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_018",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00070",
+      "sentence_id": "S_00780",
       "translations": {
         "en": "We bought tomatoes at the market.",
         "de": "Wir haben Tomaten auf dem Markt gekauft."
@@ -1025,11 +997,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_018",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00071",
+      "sentence_id": "S_00781",
       "translations": {
         "en": "He puts a tomato in the salad.",
         "de": "Er legt eine Tomate in den Salat."
@@ -1048,11 +1019,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N06_018",
-      "minimum_level": 6
+      "minimum_level": 23
     },
     {
-      "sentence_id": "S_00073",
+      "sentence_id": "S_00783",
       "translations": {
         "en": "She eats rice every day.",
         "de": "Sie isst jeden Tag Reis."
@@ -1071,34 +1041,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_020",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00075",
-      "translations": {
-        "en": "My friend wants more rice.",
-        "de": "Mein Freund will mehr Reis."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V05_004",
-          "grammatical_form": "verb/de_3s_present"
-        },
-        {
-          "guid": "N06_020",
-          "grammatical_form": "noun/de_accusative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N06_020",
       "minimum_level": 5
     },
     {
-      "sentence_id": "S_00079",
+      "sentence_id": "S_00787",
       "translations": {
         "en": "They bought tomato soup at lunch.",
         "de": "Sie kauften Tomatensuppe zum Mittagessen."
@@ -1117,38 +1063,10 @@
           "grammatical_form": "noun/de_dative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_021",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00080",
-      "translations": {
-        "en": "My friend ate soup with bread.",
-        "de": "Mein Freund aß Suppe mit Brot."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "V01_001",
-          "grammatical_form": "verb/de_3s_past"
-        },
-        {
-          "guid": "N06_021",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "N06_001",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N06_021",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00081",
+      "sentence_id": "S_00788",
       "translations": {
         "en": "I buy food at the market.",
         "de": "Ich kaufe auf dem Markt Essen."
@@ -1167,11 +1085,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_092",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00083",
+      "sentence_id": "S_00790",
       "translations": {
         "en": "They have food in their bags.",
         "de": "Sie haben Essen in ihren Taschen."
@@ -1190,11 +1107,10 @@
           "grammatical_form": "noun/de_dative_plural"
         }
       ],
-      "source": "buivolas_guided_N06_092",
       "minimum_level": 2
     },
     {
-      "sentence_id": "S_00084",
+      "sentence_id": "S_00791",
       "translations": {
         "en": "Do you like this food?",
         "de": "Magst du dieses Essen?"
@@ -1209,11 +1125,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N06_092",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00085",
+      "sentence_id": "S_00850",
       "translations": {
         "en": "He is wearing a clean shirt today.",
         "de": "Er trägt heute ein sauberes Hemd."
@@ -1232,11 +1147,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_001",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00086",
+      "sentence_id": "S_00851",
       "translations": {
         "en": "She bought a blue shirt.",
         "de": "Sie kaufte ein blaues Hemd."
@@ -1255,11 +1169,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_001",
       "minimum_level": 3
     },
     {
-      "sentence_id": "S_00088",
+      "sentence_id": "S_00852",
       "translations": {
         "en": "They found a dirty shirt.",
         "de": "Sie fanden ein schmutziges Hemd."
@@ -1278,11 +1191,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_001",
-      "minimum_level": 3
+      "minimum_level": 8
     },
     {
-      "sentence_id": "S_00089",
+      "sentence_id": "S_00853",
       "translations": {
         "en": "I bought new pants yesterday.",
         "de": "Ich habe gestern eine neue Hose gekauft."
@@ -1301,11 +1213,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_002",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00092",
+      "sentence_id": "S_00855",
       "translations": {
         "en": "Do they have clean pants?",
         "de": "Haben sie saubere Hosen?"
@@ -1324,11 +1235,10 @@
           "grammatical_form": "noun/de_accusative_plural"
         }
       ],
-      "source": "buivolas_guided_N09_002",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00093",
+      "sentence_id": "S_00856",
       "translations": {
         "en": "She is wearing a red dress today.",
         "de": "Sie trägt heute ein rotes Kleid."
@@ -1347,61 +1257,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_003",
       "minimum_level": 3
     },
     {
-      "sentence_id": "S_00094",
-      "translations": {
-        "en": "My friend bought a blue dress.",
-        "de": "Mein Freund hat ein blaues Kleid gekauft."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "A02_004",
-          "grammatical_form": null
-        },
-        {
-          "guid": "N09_003",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "V06_004",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N09_003",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00095",
-      "translations": {
-        "en": "They see the dress in the store.",
-        "de": "Sie sehen das Kleid im Geschäft."
-      },
-      "linked_words": [
-        {
-          "guid": "V10_001",
-          "grammatical_form": "verb/de_3p_present"
-        },
-        {
-          "guid": "N09_003",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "N07_005",
-          "grammatical_form": "noun/de_dative_singular"
-        }
-      ],
-      "source": "buivolas_guided_N09_003",
-      "minimum_level": 1
-    },
-    {
-      "sentence_id": "S_00097",
+      "sentence_id": "S_00858",
       "translations": {
         "en": "He wears a warm jacket today.",
         "de": "Er trägt heute eine warme Jacke."
@@ -1420,11 +1279,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_005",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00098",
+      "sentence_id": "S_00859",
       "translations": {
         "en": "She bought a new jacket yesterday.",
         "de": "Sie hat gestern eine neue Jacke gekauft."
@@ -1443,11 +1301,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_005",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00100",
+      "sentence_id": "S_00860",
       "translations": {
         "en": "They put the wet jacket outside.",
         "de": "Sie legten die nasse Jacke draußen."
@@ -1470,11 +1327,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_005",
-      "minimum_level": 9
+      "minimum_level": 23
     },
     {
-      "sentence_id": "S_00101",
+      "sentence_id": "S_00861",
       "translations": {
         "en": "My shoe is by the door.",
         "de": "Mein Schuh ist an der Tür."
@@ -1489,11 +1345,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_006",
-      "minimum_level": 8
+      "minimum_level": 24
     },
     {
-      "sentence_id": "S_00102",
+      "sentence_id": "S_00862",
       "translations": {
         "en": "She bought a new shoe.",
         "de": "Sie kaufte einen neuen Schuh."
@@ -1508,11 +1363,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_006",
-      "minimum_level": 3
+      "minimum_level": 7
     },
     {
-      "sentence_id": "S_00104",
+      "sentence_id": "S_00863",
       "translations": {
         "en": "They wear the same shoes.",
         "de": "Sie tragen dieselben Schuhe."
@@ -1527,11 +1381,10 @@
           "grammatical_form": "noun/de_accusative_plural"
         }
       ],
-      "source": "buivolas_guided_N09_006",
-      "minimum_level": 3
+      "minimum_level": 5
     },
     {
-      "sentence_id": "S_00106",
+      "sentence_id": "S_00865",
       "translations": {
         "en": "She lost one blue sock.",
         "de": "Sie hat eine blaue Socke verloren."
@@ -1554,11 +1407,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_007",
       "minimum_level": 4
     },
     {
-      "sentence_id": "S_00108",
+      "sentence_id": "S_00866",
       "translations": {
         "en": "He put on clean socks.",
         "de": "Er zog saubere Socken an."
@@ -1577,11 +1429,10 @@
           "grammatical_form": "noun/de_nominative_plural"
         }
       ],
-      "source": "buivolas_guided_N09_007",
-      "minimum_level": 6
+      "minimum_level": 14
     },
     {
-      "sentence_id": "S_00109",
+      "sentence_id": "S_00867",
       "translations": {
         "en": "She is wearing a black hat today.",
         "de": "Sie trägt heute einen schwarzen Hut."
@@ -1600,11 +1451,10 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_008",
       "minimum_level": 3
     },
     {
-      "sentence_id": "S_00110",
+      "sentence_id": "S_00868",
       "translations": {
         "en": "He took off his hat.",
         "de": "Er nahm seinen Hut ab."
@@ -1619,11 +1469,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_008",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00112",
+      "sentence_id": "S_00869",
       "translations": {
         "en": "Do you want my warm hat?",
         "de": "Willst du meinen warmen Hut?"
@@ -1642,11 +1491,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_008",
-      "minimum_level": 6
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00113",
+      "sentence_id": "S_00870",
       "translations": {
         "en": "She puts on a glove.",
         "de": "Sie zieht einen Handschuh an."
@@ -1661,38 +1509,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_009",
-      "minimum_level": 6
+      "minimum_level": 23
     },
     {
-      "sentence_id": "S_00115",
-      "translations": {
-        "en": "My friend bought warm gloves.",
-        "de": "Mein Freund hat warme Handschuhe gekauft."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "A18_061",
-          "grammatical_form": null
-        },
-        {
-          "guid": "N09_009",
-          "grammatical_form": "noun/de_accusative_plural"
-        },
-        {
-          "guid": "V06_004",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N09_009",
-      "minimum_level": 5
-    },
-    {
-      "sentence_id": "S_00116",
+      "sentence_id": "S_00872",
       "translations": {
         "en": "Do you have a glove?",
         "de": "Hast du einen Handschuh?"
@@ -1711,11 +1531,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_009",
-      "minimum_level": 4
+      "minimum_level": 3
     },
     {
-      "sentence_id": "S_00117",
+      "sentence_id": "S_00873",
       "translations": {
         "en": "She is wearing a blue sweater today.",
         "de": "Sie trägt heute einen blauen Pullover."
@@ -1734,34 +1553,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_011",
       "minimum_level": 3
     },
     {
-      "sentence_id": "S_00118",
-      "translations": {
-        "en": "My friend bought a sweater yesterday.",
-        "de": "Mein Freund hat gestern einen Pullover gekauft."
-      },
-      "linked_words": [
-        {
-          "guid": "N01_059",
-          "grammatical_form": "noun/de_nominative_singular"
-        },
-        {
-          "guid": "N09_011",
-          "grammatical_form": "noun/de_accusative_singular"
-        },
-        {
-          "guid": "V06_004",
-          "grammatical_form": null
-        }
-      ],
-      "source": "buivolas_guided_N09_011",
-      "minimum_level": 3
-    },
-    {
-      "sentence_id": "S_00119",
+      "sentence_id": "S_00874",
       "translations": {
         "en": "They put the sweater on the chair.",
         "de": "Sie legten den Pullover auf den Stuhl."
@@ -1780,11 +1575,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_011",
-      "minimum_level": 6
+      "minimum_level": 10
     },
     {
-      "sentence_id": "S_00121",
+      "sentence_id": "S_00876",
       "translations": {
         "en": "I need clean underwear today.",
         "de": "Ich brauche heute saubere Unterwäsche."
@@ -1807,11 +1601,10 @@
           "grammatical_form": "noun/de_accusative_singular"
         }
       ],
-      "source": "buivolas_guided_N09_012",
-      "minimum_level": 10
+      "minimum_level": 9
     },
     {
-      "sentence_id": "S_00122",
+      "sentence_id": "S_00877",
       "translations": {
         "en": "She bought new underwear yesterday.",
         "de": "Sie hat gestern neue Unterwäsche gekauft."
@@ -1838,8 +1631,283 @@
           "grammatical_form": null
         }
       ],
-      "source": "buivolas_guided_N09_012",
-      "minimum_level": 4
+      "minimum_level": 7
+    },
+    {
+      "sentence_id": "S_01088",
+      "translations": {
+        "en": "My friend works at the hospital.",
+        "de": "Mein Freund arbeitet im Krankenhaus."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V01_007",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N07_003",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01089",
+      "translations": {
+        "en": "My friend works at a restaurant.",
+        "de": "Mein Freund arbeitet in einem Restaurant."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": null
+        },
+        {
+          "guid": "V01_007",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N07_006",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01090",
+      "translations": {
+        "en": "My friend works at the bank.",
+        "de": "Mein Freund arbeitet bei der Bank."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V01_007",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N07_008",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01091",
+      "translations": {
+        "en": "My friend works at the museum.",
+        "de": "Mein Freund arbeitet im Museum."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V01_007",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N07_010",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01092",
+      "translations": {
+        "en": "My friend works at the fire station.",
+        "de": "Mein Freund arbeitet in der Feuerwache."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V01_007",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N07_011",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01093",
+      "translations": {
+        "en": "My friend does not like meat.",
+        "de": "Mein Freund mag kein Fleisch."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": null
+        },
+        {
+          "guid": "V05_001",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N06_007",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 3
+    },
+    {
+      "sentence_id": "S_01095",
+      "translations": {
+        "en": "My friend gave me an apple.",
+        "de": "Mein Freund hat mir einen Apfel gegeben."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "N06_015",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "V06_005",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01096",
+      "translations": {
+        "en": "My friend wants more rice.",
+        "de": "Mein Freund will mehr Reis."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V05_004",
+          "grammatical_form": "verb/de_3s_present"
+        },
+        {
+          "guid": "N06_020",
+          "grammatical_form": "noun/de_accusative_singular"
+        }
+      ],
+      "minimum_level": 3
+    },
+    {
+      "sentence_id": "S_01097",
+      "translations": {
+        "en": "My friend ate soup with bread.",
+        "de": "Mein Freund aß Suppe mit Brot."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "V01_001",
+          "grammatical_form": "verb/de_3s_past"
+        },
+        {
+          "guid": "N06_021",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "N06_001",
+          "grammatical_form": "noun/de_dative_singular"
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01099",
+      "translations": {
+        "en": "My friend bought a blue dress.",
+        "de": "Mein Freund hat ein blaues Kleid gekauft."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "A02_004",
+          "grammatical_form": null
+        },
+        {
+          "guid": "N09_003",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "V06_004",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 5
+    },
+    {
+      "sentence_id": "S_01102",
+      "translations": {
+        "en": "My friend bought warm gloves.",
+        "de": "Mein Freund hat warme Handschuhe gekauft."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "A18_061",
+          "grammatical_form": null
+        },
+        {
+          "guid": "N09_009",
+          "grammatical_form": "noun/de_accusative_plural"
+        },
+        {
+          "guid": "V06_004",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 7
+    },
+    {
+      "sentence_id": "S_01103",
+      "translations": {
+        "en": "My friend bought a sweater yesterday.",
+        "de": "Mein Freund hat gestern einen Pullover gekauft."
+      },
+      "linked_words": [
+        {
+          "guid": "N01_059",
+          "grammatical_form": "noun/de_nominative_singular"
+        },
+        {
+          "guid": "N09_011",
+          "grammatical_form": "noun/de_accusative_singular"
+        },
+        {
+          "guid": "V06_004",
+          "grammatical_form": null
+        }
+      ],
+      "minimum_level": 5
     }
   ]
 }

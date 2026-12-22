@@ -2,7 +2,7 @@
   "version": 1,
   "language": "chinese",
   "language_code": "zh",
-  "generated_at": "2026-12-20T20:59:49Z",
+  "generated_at": "2026-12-22T16:42:25Z",
   "config": {
     "audio_prefix": "/staging",
     "available_voices": [
@@ -1569,7 +1569,7 @@
           "en": "Describing Appearance"
         },
         "cefr": "B1",
-        "freq_rank": 13434
+        "freq_rank": 13549
       },
       {
         "level": 105,
@@ -2612,7 +2612,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 7345
+        "freq_rank": 7453
       },
       {
         "level": 219,
@@ -2690,7 +2690,7 @@
         "cefr": "B1",
         "series": "abstract-concepts",
         "volume": 1,
-        "freq_rank": 1310
+        "freq_rank": 1351
       },
       {
         "level": 222,
@@ -3698,7 +3698,7 @@
           "daily-life",
           "heritage"
         ],
-        "freq_rank": 7968
+        "freq_rank": 7988
       },
       {
         "level": 314,
@@ -3763,7 +3763,7 @@
           "heritage",
           "school"
         ],
-        "freq_rank": 8622
+        "freq_rank": 7895
       },
       {
         "level": 318,
@@ -3972,7 +3972,7 @@
           "en": "Birds, Reptiles and Amphibians"
         },
         "cefr": "B2",
-        "freq_rank": 15514
+        "freq_rank": 15527
       },
       {
         "level": 333,
@@ -4233,7 +4233,7 @@
           "en": "Describing Appearance 2"
         },
         "cefr": "B2",
-        "freq_rank": 15366
+        "freq_rank": 15564
       },
       {
         "level": 384,
@@ -4589,7 +4589,7 @@
           "daily-life",
           "work"
         ],
-        "freq_rank": 9392
+        "freq_rank": 9610
       },
       {
         "level": 445,
@@ -4653,7 +4653,7 @@
         "content_flags": [
           "drugs"
         ],
-        "freq_rank": 13747
+        "freq_rank": 13792
       },
       {
         "level": 455,
@@ -4955,10 +4955,10 @@
   "word_files": [
     {
       "id": "levels_1_5",
-      "filename": "3f14144e56043fbc34d4b01844d9033a.json",
+      "filename": "6853be32efe690309ba7fde7f53225ae.json",
       "display_name": "Levels 1-5",
       "type": "words",
-      "md5": "3f14144e56043fbc34d4b01844d9033a",
+      "md5": "6853be32efe690309ba7fde7f53225ae",
       "levels": [
         1,
         2,
@@ -4999,10 +4999,10 @@
     },
     {
       "id": "levels_6_10",
-      "filename": "1ca33f2ee7cac07e39173d341c2adbb8.json",
+      "filename": "f5c1b6c4dad1c139e449ebc417454258.json",
       "display_name": "Levels 6-10",
       "type": "words",
-      "md5": "1ca33f2ee7cac07e39173d341c2adbb8",
+      "md5": "f5c1b6c4dad1c139e449ebc417454258",
       "levels": [
         6,
         7,
@@ -5049,10 +5049,10 @@
     },
     {
       "id": "levels_11_15",
-      "filename": "6cced6152dc2f6f19b911b15e629471a.json",
+      "filename": "c8c9ade35de348284a9462901beceeec.json",
       "display_name": "Levels 11-15",
       "type": "words",
-      "md5": "6cced6152dc2f6f19b911b15e629471a",
+      "md5": "c8c9ade35de348284a9462901beceeec",
       "levels": [
         11,
         12,
@@ -5085,10 +5085,10 @@
     },
     {
       "id": "levels_16_20",
-      "filename": "fa4576e814d843f19cae2b1db31522f4.json",
+      "filename": "47d88b48d7569ccc4d6005993e41c72e.json",
       "display_name": "Levels 16-20",
       "type": "words",
-      "md5": "fa4576e814d843f19cae2b1db31522f4",
+      "md5": "47d88b48d7569ccc4d6005993e41c72e",
       "levels": [
         16,
         17,
@@ -5135,10 +5135,10 @@
     },
     {
       "id": "levels_21_25",
-      "filename": "36f0e3cdf06e3104bae5bba355dbb604.json",
+      "filename": "d667cc9f0299056113a7ea9f4efc666c.json",
       "display_name": "Levels 21-25",
       "type": "words",
-      "md5": "36f0e3cdf06e3104bae5bba355dbb604",
+      "md5": "d667cc9f0299056113a7ea9f4efc666c",
       "levels": [
         21,
         22,
@@ -5179,10 +5179,10 @@
     },
     {
       "id": "levels_26_30",
-      "filename": "c8800e789c33fe6a77a98677d8276f81.json",
+      "filename": "795775ca3667ca8ce409c07faecb694f.json",
       "display_name": "Levels 26-30",
       "type": "words",
-      "md5": "c8800e789c33fe6a77a98677d8276f81",
+      "md5": "795775ca3667ca8ce409c07faecb694f",
       "levels": [
         26,
         27,
@@ -5219,10 +5219,10 @@
     },
     {
       "id": "levels_100_124",
-      "filename": "1a10268dc3eda15f1cdd652bd4d4d47a.json",
+      "filename": "f507fbeaa4380bb149160e802743f4a9.json",
       "display_name": "Levels 100-124",
       "type": "words",
-      "md5": "1a10268dc3eda15f1cdd652bd4d4d47a",
+      "md5": "f507fbeaa4380bb149160e802743f4a9",
       "levels": [
         100,
         101,
@@ -5251,7 +5251,7 @@
         124
       ],
       "required": true,
-      "word_count": 595,
+      "word_count": 594,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5326,10 +5326,10 @@
     },
     {
       "id": "levels_125_149",
-      "filename": "e9816e0bd8d8cbb485095680af1bb830.json",
+      "filename": "90b82e6fd68a09f39367506cad4f94e3.json",
       "display_name": "Levels 125-149",
       "type": "words",
-      "md5": "e9816e0bd8d8cbb485095680af1bb830",
+      "md5": "90b82e6fd68a09f39367506cad4f94e3",
       "levels": [
         125,
         126,
@@ -5358,7 +5358,7 @@
         149
       ],
       "required": true,
-      "word_count": 397,
+      "word_count": 398,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5414,10 +5414,10 @@
     },
     {
       "id": "levels_150_174",
-      "filename": "980b75cf3e2979829de1c7620f8c55db.json",
+      "filename": "8732f5d1ed75bcb9e6d93354a26c892c.json",
       "display_name": "Levels 150-174",
       "type": "words",
-      "md5": "980b75cf3e2979829de1c7620f8c55db",
+      "md5": "8732f5d1ed75bcb9e6d93354a26c892c",
       "levels": [
         150,
         151,
@@ -5488,10 +5488,10 @@
     },
     {
       "id": "levels_175_199",
-      "filename": "f6297c82e617da6b7a9b766313a92a68.json",
+      "filename": "030a6090ef495f29f18e1b9736d2321d.json",
       "display_name": "Levels 175-199",
       "type": "words",
-      "md5": "f6297c82e617da6b7a9b766313a92a68",
+      "md5": "030a6090ef495f29f18e1b9736d2321d",
       "levels": [
         175,
         176,
@@ -5520,7 +5520,7 @@
         199
       ],
       "required": true,
-      "word_count": 470,
+      "word_count": 473,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5567,10 +5567,10 @@
     },
     {
       "id": "levels_200_224",
-      "filename": "525031ae6fb61dc1b65984f775cac757.json",
+      "filename": "0f9ef2c61af9d16350ca84fcea678e6d.json",
       "display_name": "Levels 200-224",
       "type": "words",
-      "md5": "525031ae6fb61dc1b65984f775cac757",
+      "md5": "0f9ef2c61af9d16350ca84fcea678e6d",
       "levels": [
         200,
         201,
@@ -5599,7 +5599,7 @@
         224
       ],
       "required": true,
-      "word_count": 673,
+      "word_count": 680,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5680,10 +5680,10 @@
     },
     {
       "id": "levels_225_249",
-      "filename": "56c00c9a83281d42fde8f9609709db90.json",
+      "filename": "9e78b4c1d9d33e1a15852f1a7adb430e.json",
       "display_name": "Levels 225-249",
       "type": "words",
-      "md5": "56c00c9a83281d42fde8f9609709db90",
+      "md5": "9e78b4c1d9d33e1a15852f1a7adb430e",
       "levels": [
         225,
         226,
@@ -5712,7 +5712,7 @@
         249
       ],
       "required": true,
-      "word_count": 569,
+      "word_count": 570,
       "groups": [
         "Activity",
         "Approximation",
@@ -5758,10 +5758,10 @@
     },
     {
       "id": "levels_250_274",
-      "filename": "fe41f0582c16e3902089f0a5ea0089e0.json",
+      "filename": "dcc23b409a7759027dd37a6899d7cd37.json",
       "display_name": "Levels 250-274",
       "type": "words",
-      "md5": "fe41f0582c16e3902089f0a5ea0089e0",
+      "md5": "dcc23b409a7759027dd37a6899d7cd37",
       "levels": [
         250,
         251,
@@ -5790,7 +5790,7 @@
         274
       ],
       "required": true,
-      "word_count": 418,
+      "word_count": 419,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5828,15 +5828,16 @@
         "Rule-Defined Action",
         "Small Movable Object",
         "Spatial Division",
-        "Sports/Game Equipment"
+        "Sports/Game Equipment",
+        "Vehicle"
       ]
     },
     {
       "id": "levels_275_299",
-      "filename": "f2279bfaf326592673114012ee40e203.json",
+      "filename": "ab77d749dbfa76ea1c42eab3a87e5e8a.json",
       "display_name": "Levels 275-299",
       "type": "words",
-      "md5": "f2279bfaf326592673114012ee40e203",
+      "md5": "ab77d749dbfa76ea1c42eab3a87e5e8a",
       "levels": [
         275,
         276,
@@ -5865,7 +5866,7 @@
         299
       ],
       "required": true,
-      "word_count": 721,
+      "word_count": 731,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -5936,10 +5937,10 @@
     },
     {
       "id": "levels_300_324",
-      "filename": "9a0ab0e84d7d9e028559bd544e65ffc8.json",
+      "filename": "51f69ce86fc9c1f509126fb751aace8f.json",
       "display_name": "Levels 300-324",
       "type": "words",
-      "md5": "9a0ab0e84d7d9e028559bd544e65ffc8",
+      "md5": "51f69ce86fc9c1f509126fb751aace8f",
       "levels": [
         300,
         301,
@@ -5968,7 +5969,7 @@
         324
       ],
       "required": true,
-      "word_count": 1000,
+      "word_count": 1010,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6044,10 +6045,10 @@
     },
     {
       "id": "levels_325_349",
-      "filename": "38c4a69b0115757023971b25e2627768.json",
+      "filename": "8bff95e9492f5d911eefa9b7bbb3e0f4.json",
       "display_name": "Levels 325-349",
       "type": "words",
-      "md5": "38c4a69b0115757023971b25e2627768",
+      "md5": "8bff95e9492f5d911eefa9b7bbb3e0f4",
       "levels": [
         325,
         326,
@@ -6076,7 +6077,7 @@
         349
       ],
       "required": true,
-      "word_count": 365,
+      "word_count": 371,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6139,15 +6140,16 @@
         "Spatial Orientation",
         "Sports/Game Equipment",
         "Symbolic Element",
-        "Technology/Digital"
+        "Technology/Digital",
+        "Temporal Status"
       ]
     },
     {
       "id": "levels_350_374",
-      "filename": "345596f29252a7f161652728ea789d0e.json",
+      "filename": "6812bf1e0ff40a075c714c382e7a505a.json",
       "display_name": "Levels 350-374",
       "type": "words",
-      "md5": "345596f29252a7f161652728ea789d0e",
+      "md5": "6812bf1e0ff40a075c714c382e7a505a",
       "levels": [
         350,
         351,
@@ -6176,7 +6178,7 @@
         374
       ],
       "required": true,
-      "word_count": 368,
+      "word_count": 371,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6222,10 +6224,10 @@
     },
     {
       "id": "levels_375_399",
-      "filename": "6f12ef679411d8688cf46add558bb9f5.json",
+      "filename": "fbd98f8d84c00aed173f7b2b65320562.json",
       "display_name": "Levels 375-399",
       "type": "words",
-      "md5": "6f12ef679411d8688cf46add558bb9f5",
+      "md5": "fbd98f8d84c00aed173f7b2b65320562",
       "levels": [
         375,
         376,
@@ -6254,7 +6256,7 @@
         399
       ],
       "required": true,
-      "word_count": 330,
+      "word_count": 337,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6318,10 +6320,10 @@
     },
     {
       "id": "levels_400_424",
-      "filename": "27dfc85c5350cc261eebd97acee69c6d.json",
+      "filename": "4b35959374c08c0259dbf0d9d8b6ee34.json",
       "display_name": "Levels 400-424",
       "type": "words",
-      "md5": "27dfc85c5350cc261eebd97acee69c6d",
+      "md5": "4b35959374c08c0259dbf0d9d8b6ee34",
       "levels": [
         400,
         401,
@@ -6350,7 +6352,7 @@
         424
       ],
       "required": true,
-      "word_count": 493,
+      "word_count": 496,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6418,10 +6420,10 @@
     },
     {
       "id": "levels_425_449",
-      "filename": "8c26409481e6a1129c4d25df4fc25bf3.json",
+      "filename": "3f9969b96b84c614b52eeaacac040d11.json",
       "display_name": "Levels 425-449",
       "type": "words",
-      "md5": "8c26409481e6a1129c4d25df4fc25bf3",
+      "md5": "3f9969b96b84c614b52eeaacac040d11",
       "levels": [
         425,
         426,
@@ -6450,7 +6452,7 @@
         449
       ],
       "required": true,
-      "word_count": 509,
+      "word_count": 512,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6508,6 +6510,7 @@
         "Small Movable Object",
         "Social Institution",
         "Social Interaction",
+        "Sports/Game Equipment",
         "Stative Relation",
         "Symbolic Element",
         "Tactic",
@@ -6519,10 +6522,10 @@
     },
     {
       "id": "levels_450_474",
-      "filename": "c20e9e00f0228fb0f764ae1dac7e47c1.json",
+      "filename": "8f12edbf30ea2ef238ef516129885dc2.json",
       "display_name": "Levels 450-474",
       "type": "words",
-      "md5": "c20e9e00f0228fb0f764ae1dac7e47c1",
+      "md5": "8f12edbf30ea2ef238ef516129885dc2",
       "levels": [
         450,
         451,
@@ -6551,7 +6554,7 @@
         474
       ],
       "required": true,
-      "word_count": 356,
+      "word_count": 359,
       "groups": [
         "Abstract Condition",
         "Activity",
@@ -6598,10 +6601,10 @@
     },
     {
       "id": "levels_475_499",
-      "filename": "ade828224775c4bec6b60b12fd26772a.json",
+      "filename": "deec48c329015ff1321ab23881165788.json",
       "display_name": "Levels 475-499",
       "type": "words",
-      "md5": "ade828224775c4bec6b60b12fd26772a",
+      "md5": "deec48c329015ff1321ab23881165788",
       "levels": [
         475,
         476,
@@ -6630,7 +6633,7 @@
         499
       ],
       "required": true,
-      "word_count": 324,
+      "word_count": 326,
       "groups": [
         "Activity",
         "Aspectual",
